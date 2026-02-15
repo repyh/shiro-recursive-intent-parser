@@ -1,0 +1,422 @@
+resume the playback then check the time|2
+floor dirty mop it | 1
+if the pipe leaks call plumber | 4
+tell me the secret and keep it safe|3
+lower the seat play racing game|2 # Implicit split
+good morning start the kettle|1
+resume the play and turn up volume then enjoy | 3
+stock price today|-1
+start car then drive home and park car | 2
+before the show find your seat | 3
+stop|-1
+turn off the grinder start the pour|3 # Implicit split
+left and right | -1
+exit venture harvest gain|1
+brew the coffee and pour into mugs|3
+adjust the thermostat to 22 then start the heater|5
+close the safe forget the code|2 # Implicit split
+manage the team lead the group|2 # Implicit split
+yay! we won|0
+eat fish and chips and watch tv | 3
+proofread paper fix errors|1
+wait for the wait | -1
+stop the race then restart the level|2
+no thanks|-1
+raise the flag and play the anthem|2
+adjust the back yard sprinklers and water the green lawn|5
+look for hotels and list the prices|2
+close the blinds turn on the lamp|2 # Implicit split
+really? that's cool|0
+where is the exit and run to it|3
+play some music|-1
+i don't know|-1
+bits and pieces | -1
+search for comedy and show me the list|2
+open the heavy wooden garage door and turn on lights|6
+find the radio station then save to presets|3
+get out. now|1
+play the video and maximize the screen|2
+convert the units and show the value|3
+shuffle the playlist and start the music|3
+check the battery and show the status|3
+train the staff and update the manual|2
+unlock the document and start editing|2
+check the news|-1
+ready?|-1
+find my phone and ring it and also vibrates|2
+search for beatles and play yesterday|3
+turn off the grinder then start the pour|3
+signal weak move closer | 1
+they are neck and neck in race | -1
+go away. i want to be alone|1
+wife calling stop game | 1
+whenever you call, i will answer|3
+show the movie and grab the popcorn|2
+turn on the coffee machine in the kitchen and wake me|7
+open the curtains wide and wake me up|3
+wow! that is amazing|0
+delegate the work and track progress|2
+scan the photo and upload to drive|2
+coffee is ready notify me | 2
+analyze market find niche|1
+save the save | -1
+stream the audio while you exercise | 3
+time is up stop task | 2
+neck and neck | -1
+open curtains then cook food and brew coffee | 2
+open the pantry add milk to list|2 # Implicit split
+where is the truth seek it|3 # Implicit split
+read the label but dont open | 3
+buy the ticket and go inside | 3
+lower the garage door activate the cameras|3 # Implicit split
+stop the race restart the level|2 # Implicit split
+open the curtains and let in the light|2
+pause the lecture and take a note|2
+check my tasks|-1
+get the mail and read the letter then reply | 3
+sow seeds then water soil and wait weeks | 2
+play the latest rock album by the beatles and show lyrics|7
+set a timer for five minutes start it|5 # Implicit split
+turn on projector and lower the screen then play | 3
+shuffle everything|-1
+how are you? i am fine|2
+where?|-1
+before you cook wash your hands | 3
+sink full wash dishes | 1
+what is the weather and tell me the time|3
+turn on the smart plug and start the kettle|4
+if the trail is blocked return | 5
+how are you? i am fine|2
+share file give permissions|1
+lock the gate|-1
+who is calling and answer the call|2
+listen here. i have an idea|1
+when the tour starts follow guide | 4
+write email then check spelling and send it | 2
+park the car then lock it | 3
+check the calendar add an event|2 # Implicit split
+shuffle the tracks as well as the albums|2
+scan the document and send via email|3
+what is the code enter the system|3 # Implicit split
+load the site and read the article then comment | 3
+no way. that's impossible|1
+laundry is ready move it | 2
+set a reminder and notify me|2
+what is the goal and start the project|3
+remind me |-1
+enter the store and find the aisle then shop | 3
+hey! look at me|0
+lock the front door and arm the alarm|3
+who is the actor and list the movies|3
+if the bug appears fix it | 4
+check the oven but dont open | 3
+set AC to 75|-1
+cat is hungry feed it | 3
+recommend a profile and follow them|2
+find my favorites and play them all|3
+where am i and show me the map|2
+goodnight lock front door|0
+archive mail delete spam|1
+sooner or later | -1
+stop the vacuum|-1
+udah pagi bangunin adek | 2
+when the morning comes wake up | 4
+who is the best and learn from them|3
+who is the winner what is the score|3 # Implicit split
+what is for lunch find a place|3 # Implicit split
+play the next episode turn off the lights|3 # Implicit split
+what is the dollar rate and check the trend|4
+code feature run tests|1
+how far is mars and what is the gravity|3
+who is the winner and what is the score|3
+phew! that was close|0
+find rock music|-1
+navigate the turn and stay slow | 3
+run the track and lift the weights then rest | 3
+pick the seat then sit down | 3
+turn off the lights stop music|3 # Implicit split
+what is the level and reach the top|3
+unless it is free, i don't want it|3
+turn on the lights, then play music|3
+peel the potato and boil the water then mash | 3
+shuffle the tracks and start the party|3
+set a timer for five minutes and start it|5
+update app then restart phone and check logs | 2
+what is the current weather in san francisco and the traffic|8
+print the report and stapled the pages|2
+secure funding launch startup|1
+dim the deck lights then start the grill|3
+how?|-1
+code the feature run the tests|2 # Implicit split
+study the book and take the notes then exam | 3
+turn on the high beams and watch the road|4
+if the machine breaks stop it | 4
+activate the fan and open the door|2
+shuffle my liked songs and turn on shuffle|3
+turn on the floor lamp and turn off the ceiling fan|4
+stop the podcast and save the position|2
+lock the door and window|2
+rock and roll | -1
+find the concert then book a seat|2
+check the kitchen lights and turn them off|3
+activate the full house security mode and alert the police|6
+check the front porch security cameras and lock all doors|6
+open the right window and close the left window|3
+thanks. i appreciate it|0
+set the kitchen temperature to seventy degrees and start heater|7
+turn off the backyard spots and lock the gate|4
+is the light on|-1
+play the latest news and read the weather|3
+turn on the lamp and start the timer|3
+turn off the furnace and open the window|3
+check the perimeter and secure the area|2
+show the path and lead the way|2
+publish the post and share on twitter|2
+check the list and cross the items then finish | 3
+show the results sort by date|2 # Implicit split
+stop the music i am tired|2 # Implicit split
+cancel task stop process|1
+more or less | -1
+cook mac and cheese then play music | 3
+check the doorbell and show the feed|2
+bed and breakfast | -1
+because i love you, i help you|3
+stop and go | -1
+play the play | -1
+exam tomorrow start study | 1
+i will toss and turn tonight | -1
+turn on the big blue living room lights and play jazz|8
+what is for lunch and find a place|3
+activate the fan turn on the ac|2 # Implicit split
+update the system and restart the phone then check apps | 3
+fund the project start the build|2 # Implicit split
+read the pros and cons then | 5
+open calendar|-1
+hurry up! we are late|1
+where is the light find the way|3 # Implicit split
+monitor logs check errors|1
+check the news|-1
+what is the level and reach the top|3
+hands dirty wash them | 1
+recruit the talent grow the company|2 # Implicit split
+glasses dirty clean them | 1
+recommend a movie and start the trailer|2
+after you eat wash the dishes | 3
+print the report stapled the pages|2 # Implicit split
+session ended log out | 1
+resume the loop then change the pitch|2
+find a movie then check the ratings|2
+scan image then crop edges and save file | 2
+check the gate and lock the door then alarm | 3
+look|-1
+find the rock station and set volume to 5|3
+go|-1
+turn on the garage lights check the bike|4 # Implicit split
+drive the route while i sleep | 3
+after the storm check the roof | 3
+turn off heater and open the windows then leave house | 3
+search for comedy and show me the list|2
+stay through thick and thin | -1
+what is the difference and explain the reason|3
+activate the party mode and turn on strobe lights|3
+delete the folder and empty the bin|2
+turn off the hazard lights speed up|4 # Implicit split
+turn on the blue lights and play rock|3
+turn off the lights and stop music|3
+upload the photo and share with friends|3
+support the customers fix issues|2 # Implicit split
+it happens now and then | -1
+clear the desk then start work | 3
+check my tasks|-1
+set a timer|-1
+shoes muddy clean them | 1
+play white noise and set it to low|2
+i am home open gate | 2
+i like tea, while he likes coffee|3
+udah beres beresin kamar | 2
+the water is hot and cold | -1
+day and night cycle|-1
+after you dance take a break | 3
+raise the desk and start the work timer|2
+wait|-1
+save the document and close the file then exit app | 3
+where is my phone and make it ring|3
+mount the drive and copy the data then eject | 3
+calculate the average and print the result|3
+excuse me. do you have the time|2
+shirt wrinkled iron it | 1
+share the file and give permissions|2
+check the basement humidity and start the dehumidifier|3
+battery low save work | 1
+rake the leaves and bag them up then throw | 3
+door unlocked lock it | 1
+turn on the ac and set to 70|3
+who is the boss follow the lead|3 # Implicit split
+survey the users and improve the app|2
+what is the definition then show examples|3
+dim the screen then start the video|2
+show the list and select the first|2
+activate party mode|-1
+east and west side|-1
+set the alarm then sleep well | 3
+check the check | -1
+child home open door | 1
+stop the watch|-1
+slow the car and watch the signs then turn | 3
+bread and butter | -1
+tell me the truth and don't lie|3
+laundry finished move it | 1
+dryer is finished empty it | 2
+close the side window while you lock the garage|3
+the ball went up and down | -1
+before you code write the logic | 3
+sorry. i didn't mean it|0
+raise the thermostat close the curtains|2 # Implicit split
+buy some milk and get some eggs|2
+where is the gold and dig for it|3
+check the noisy air conditioner and report the problem at once|4
+stop the stream clear the cache|2 # Implicit split
+recommend a book and add to wishlist|2
+order fish and chips and soda|4
+check the noisy air conditioner report the problem at once|4 # Implicit split
+show the news then check the weather|2
+read the news and summary for me|3
+sand the wood then stain it | 3
+expand the reach and enter new market|2
+search for salt and pepper|-1
+analyze the market and find the niche|2
+where is the park and find the entrance|3
+after you code run the tests | 3
+turn off the fog lights then slow down|4
+vacation starts pack bags | 1
+mute the audio|-1
+check the tasks mark as done|2 # Implicit split
+read the document and summarize it|2
+search for the file and find the path|3
+start the engine then | 3
+shuffle my liked songs and turn on shuffle|3
+stop the noise listen to silence|2 # Implicit split
+thanks.|-1
+wake up early and do the yoga then breakfast | 3
+search for hotels book a room|2 # Implicit split
+go. |-1
+input received process data | 1
+turn on the humidifer as well as the air purifier|4
+translate hello|-1
+stay! it is cold|0
+system error restart now | 1
+turn on the ac and set to 70|3
+check the tasks and mark as done|2
+lower the garage door then activate the cameras|3
+edit the entry and update the date|2
+show the evidence prove the point|2 # Implicit split
+it is dark activate lamps|2
+it is a bird and a plane | -1
+check the blindspot and signal the turn then merge | 3
+play the audio and record the voice|2
+remove the item check the total|2 # Implicit split
+calculate average print result|1
+set the kitchen temperature to seventy degrees and start heater|7
+open the wine cooler and pick a bottle|3
+wash the dishes and dry them up|3
+fix the fence and paint the wood then check | 3
+bye. see you|0
+they went in and out quickly | -1
+scan the disk and fix the errors then reboot | 3
+fail.|-1
+resume the audiobook then set a sleep timer|2
+turn on the smart plug and start the kettle|4
+search for a trend join the challenge|3 # Implicit split
+close the safe and forget the code|2
+test the bulb while you stand | 3
+deactivate the heater and close the window|2
+after the gym take a shower | 3
+turn on the ceiling fan and turn off the floor lamp|4
+rewind ten seconds and listen again|2
+add the item and check out | 3
+check the mail and bring it | 3
+before you speak think a second | 3
+open the hood and check the oil|2
+mac and cheese | -1
+check the noisy air conditioner and report the problem at once|4
+probably. check it out|0
+supply and demand | -1
+left and right indicators|-1
+play hide and seek with me | -1
+gue laper pesen gofood | 1
+activate the irrigation system and water the lawn|3
+pause the lecture take a note|2 # Implicit split
+what is the code and enter the system|3
+delete this|-1
+open the curtains and let in the light|2
+leak detected shut valve | 1
+secure the funding and launch the startup|2
+where is it? search again|2
+search for salt and pepper|-1
+stop the wash and check the level|2
+play the live performance and cast to tv|3
+copy text paste words|1
+knife and fork | -1
+this is a trial and error process | -1
+rules and regulations | -1
+close the gate and release the dogs|2
+trial and error | -1
+what is a tree and explain the types|3
+day and night | -1
+milk is empty add to list | 2
+close the trunk and driving away|2
+fire detected run alarm | 1
+close the window and pull the blind then sleep | 3
+peel the potatoes and mash them up|3
+bake a cake and preheat the oven|3
+provided that you pay, i will work|3
+show the way follow the sign|2 # Implicit split
+recruit the talent and grow the company|2
+wherever you go, i will follow|3
+what is the meaning find the purpose|3 # Implicit split
+shuffle everything|-1
+backup the data and shutdown the server|2
+find a movie check the ratings|2 # Implicit split
+oven hot turn off | 1
+fail.|-1
+deliver the product and get feedback|2
+taxi waiting go outside | 1
+unlock the back door and turn on porch lights|3
+show me the ups and downs chart | -1
+play the melody and harmonize with it|2
+survey the users and improve the app|2
+oil and water | -1
+yes and no | -1
+no. i won't|0
+key missing find it | 1
+come on! try harder|1
+whenever you call, i will answer|3
+rain or shine | -1
+what is the height of everest who climbed it|5 # Implicit split
+activate the safe and hide the jewels|2
+certainly. i will do it|1
+wear and tear | -1
+after the exam forget the stress | 3
+activate the engine start the journey|2 # Implicit split
+raise the blinds to fifty percent and turn on lights|6
+maybe. i am not sure|0
+brush your teeth and wash your face then dress | 3
+where is the park and find the entrance|3
+before you jump look down first | 3
+resume the loop then change the pitch|2
+dim the lights|-1
+print the report and file the papers|3
+show the way and follow the sign|2
+tell me the facts cite the sources|3 # Implicit split
+jump! avoid the hole|0
+play the jazz channel and dim the lights|3
+stop the recording and upload to cloud|3
+if the question is hard skip | 5
+what a day! i am exhausted|2
+however it works, fix it|2
+dim the deck lights start the grill|3 # Implicit split
+who is in charge and contact them|3
+compress the image and send via email|3
+watch out! a car is coming|1
+shut the front door|-1
+turn on the yellow lights and play classical|3

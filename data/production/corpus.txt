@@ -1,0 +1,2606 @@
+turn on the lights and play music|3
+turn off the lights and stop music|3
+activate the security system and lock the door|3
+deactivate security and open the gate|2
+open the curtains and let in the light|2
+close the blinds and turn on the lamp|2
+turn on the ac and set to 70|3
+turn off the furnace and open the window|3
+lock the front door and arm the alarm|3
+unlock the back door and turn on porch lights|3
+raise the thermostat and close the curtains|2
+lower the temperature then turn off the fan|2
+brighten the living room and start the fireplace|4
+dim the bedroom lights and play soft music|3
+check the kitchen lights and turn them off|3
+set the coffee maker and wake me up|3
+start the microwave and set a timer|2
+stop the dishwasher and open the door|2
+vacuum the hallway and mop the kitchen|2
+clean the pool and check the filter|2
+turn on the kitchen light and turn off the oven|4
+adjust the thermostat to 22 then start the heater|5
+open the master bedroom curtains and play relaxing jazz|5
+close the side window while you lock the garage|3
+turn on the humidifer as well as the air purifier|4
+check the basement humidity and start the dehumidifier|3
+raise the blinds to fifty percent and turn on lights|6
+lower the garage door then activate the cameras|3
+open the mailbox and check for new mail|2
+close the gate and release the dogs|2
+turn on the smart plug and start the kettle|4
+turn off the power strip then check the fuse|4
+activate the irrigation system and water the lawn|3
+deactivate the sprinklers then mow the grass|2
+turn on the fountain and brighten the patio|3
+turn off the pool lights and cover the pool|4
+open the attic vents and turn on the fan|3
+close the basement door and lock it|3
+set the dinner scene and play soft music|3
+activate the party mode and turn on strobe lights|3
+brighten the hallway and dim the nursery|2
+dim the deck lights then start the grill|3
+turn on the pathway lights and unlock the shed|4
+turn off the backyard spots and lock the gate|4
+check the smart lock and notify me|3
+set the porch lights to red and play spooky sounds|6
+lower the kitchen blinds and turn on the stove|3
+raise the skylight and check the weather|2
+open the pantry and add milk to list|2
+close the fridge door and start the timer|3
+turn on the electric blanket and dim the lights|4
+turn off the bread maker and open the lid|4
+activate the vacuum and clean the rug|2
+stop the robot and return to base|2
+check the battery level and charge the device|3
+set the volume to ten and play news|4
+brighten the display and open the dashboard|2
+dim the screen then start the video|2
+turn on the projector and lower the screen|3
+turn off the monitor and lock the pc|3
+open the curtains wide and wake me up|3
+close the shades and turn on movies|2
+raise the desk and start the work timer|2
+lower the seat and play racing game|2
+activate the fan and open the door|2
+deactivate the heater and close the window|2
+turn on the shower and set the heat|3
+turn off the tap then check the level|3
+open the medicine cabinet and find the bandage|3
+close the laundry door and start the wash|3
+set the dryer to high and start the cycle|5
+turn on the garage lights and check the bike|4
+turn off the yard lights then go to sleep|4
+lock the pet door and turn on the camera|3
+unlock the guest house and notify the friend|3
+activate the safe and hide the jewels|2
+check the doorbell and show the feed|2
+turn on the espresso machine and grab a cup|4
+turn off the grinder then start the pour|3
+open the wine cooler and pick a bottle|3
+close the safe and forget the code|2
+raise the flag and play the anthem|2
+lower the mast and drop the sail|2
+activate the engine and start the journey|2
+stop the car and park the vehicle|2
+check the tire pressure and refill the air|3
+set the destination and start the navigation|2
+turn on the blinker and turn the wheel|3
+turn off the hazard lights and speed up|4
+open the hood and check the oil|2
+close the trunk and driving away|2
+lock the steering and exit the cab|2
+unlock the glovebox and find the map|2
+activate the wipers and clean the glass|2
+deactivate the cruise control and brake slowly|3
+turn on the high beams and watch the road|4
+turn off the fog lights then slow down|4
+open the sunroof and enjoy the breeze|2
+close the window and block the noise|2
+raise the window and stay inside|2
+lower the guard and let them in|2
+turn on the lights|-1
+shut the front door|-1
+lock the gate|-1
+open the window|-1
+is the light on|-1
+check the temperature|-1
+set AC to 75|-1
+dim the lights|-1
+activate party mode|-1
+stop the vacuum|-1
+play the song and show the lyrics|2
+pause the video and answer the phone|2
+skip this track and play the next one|3
+rewind ten seconds and listen again|2
+fast forward to the end and stop|4
+shuffle the playlist and start the music|3
+search for beatles and play yesterday|3
+find the rock station and set volume to 5|3
+show the movie and grab the popcorn|2
+stop the podcast and save the position|2
+resume the stream and turn up the volume|3
+play the jazz channel and dim the lights|3
+search for tutorials and open the first one|3
+find my favorites and play them all|3
+skip the intro and watch the show|2
+rewind the tape and record the audio|3
+record the program and set a timer|3
+play the next episode and turn off the lights|3
+pause the live show and go to kitchen|4
+stop the recording and upload to cloud|3
+play the latest news and read the weather|3
+search for recipes and show the video|3
+find the album and add to queue|2
+play chill beats and start my study session|2
+resume the audiobook then set a sleep timer|2
+pause the music while I take this call|2
+skip the commercials and get back to the show|2
+shuffle my liked songs and turn on shuffle|3
+search for comedy and show me the list|2
+find the radio station then save to presets|3
+recommend a movie and start the trailer|2
+show me the cast and read the bio|3
+play the trailer then buy the ticket|2
+search for artists and follow the top one|2
+find the concert then book a seat|2
+play the live performance and cast to tv|3
+pause the slideshow and zoom in|2
+resume the playback then check the time|2
+stop the music because i am tired|2
+play white noise and set it to low|2
+search for a podcast then download it|3
+find a new series and start watching|3
+skip the boring part and see the climax|3
+shuffle the tracks as well as the albums|2
+play the playlist and repeat the song|2
+pause the lecture and take a note|2
+resume the meeting then share my screen|2
+stop the stream and clear the cache|2
+play the symphony and close my eyes|2
+search for a game and download the demo|3
+find a movie then check the ratings|2
+recommend a book and add to wishlist|2
+show the map and find the location|2
+play the video and maximize the screen|2
+pause the game then save the progress|2
+resume the fight and use the special|2
+stop the race then restart the level|2
+play the intro and skip the credits|2
+search for a song then find the artist|3
+find the lyrics and sing along|2
+recommend a restaurant and show the menu|2
+show the photos and start a slideshow|2
+play the audio and record the voice|2
+pause the track and check the title|2
+resume the loop then change the pitch|2
+stop the noise and listen to silence|2
+play the melody and harmonize with it|2
+search for a trend then join the challenge|3
+find the group and send a message|2
+recommend a profile and follow them|2
+play some music|-1
+stop the playback|-1
+pause the video|-1
+next track please|-1
+volume up|-1
+mute the audio|-1
+shuffle everything|-1
+find rock music|-1
+what is playing|-1
+show the lyrics|-1
+what is the weather and tell me the time|3
+how is the traffic and check my schedule|3
+who is the winner and what is the score|3
+where is the library and find the hours|3
+what is the date and what day is it|3
+check the gold price and show the chart|3
+who wrote the book and tell me the plot|3
+how far is mars and what is the gravity|3
+what is my balance and check the transactions|3
+who is calling and answer the call|2
+where am i and show me the map|2
+what is a tree and explain the types|3
+check the stocks then read the news|2
+tell me a joke and make me laugh|3
+show the news then check the weather|2
+what is for lunch and find a place|3
+who is leonardo and show his art|2
+how long is the movie and what is the rating|4
+what is the capital and find the location|3
+check my emails and reply to john|2
+search for hotels and book a room|2
+where is the gas station and how is the price|4
+what is the height of everest and who climbed it|5
+what is the dollar rate and check the trend|4
+how is the internet and restart the router|3
+who is the author then read the summary|3
+where is my phone and make it ring|3
+what is the definition then show examples|3
+check the sensor and report the value|2
+tell me the facts and cite the sources|3
+show the results then sort by date|2
+what is the percentage and calculate the total|3
+who is the actor and list the movies|3
+where is the park and find the entrance|3
+what is the speed and record the data|3
+check the calendar and add an event|2
+tell me the story and read it slow|3
+show the list and select the first|2
+what is the difference and explain the reason|3
+who is in charge and contact them|3
+where is the key and open the box|3
+what is the goal and start the project|3
+check the status and update the log|2
+tell me the truth and don't lie|3
+show the path and lead the way|2
+what is the answer and show the work|3
+who is the boss and follow the lead|3
+where is the truth and seek it|3
+what is the meaning and find the purpose|3
+check the power and turn on backup|2
+tell me the secret and keep it safe|3
+show the evidence and prove the point|2
+what is the time and set the clock|3
+who is there and identify yourself|2
+where is the exit and run to it|3
+what is the code and enter the system|3
+check the perimeter and secure the area|2
+tell me the plan and execute it|3
+show the way and follow the sign|2
+what is the move and win the game|3
+who is the best and learn from them|3
+where is the gold and dig for it|3
+what is the law and follow the rules|3
+check the map and find the treasure|2
+tell me the news and read the headline|3
+show the chart and analyze the data|2
+what is the level and reach the top|3
+who is the master and ask for help|3
+where is the light and find the way|3
+what is the weather|-1
+tell me the time|-1
+check the news|-1
+who is that|-1
+how are you|-1
+where am i|-1
+is it raining|-1
+what is my name|-1
+stock price today|-1
+show me the map|-1
+set a timer for five minutes and start it|5
+remind me at six and set an alarm|3
+create a meeting and invite the team|2
+delete the note and clear the trash|2
+save the document and close the app|2
+print the report and stapled the pages|2
+scan the photo and upload to drive|2
+copy the text and paste in word|3
+cut the file and move to desktop|3
+delete the folder and empty the bin|2
+rename the file and save the changes|3
+compress the image and send via email|3
+extract the archive and open the folder|3
+search for the file and find the path|3
+backup the data and shutdown the server|2
+check the tasks and mark as done|2
+update the app and restart the phone|2
+set a reminder and notify me|2
+cancel the task and stop the process|2
+start the timer and focus on work|2
+add milk to the list and save it|4
+remove the item then check the total|2
+edit the entry and update the date|2
+share the file and give permissions|2
+lock the file and set a password|2
+unlock the document and start editing|2
+archive the old mail and delete Spam|3
+move the message and tag as urgent|2
+sort the list and find the peak|2
+filter the table and show the sum|2
+calculate the average and print the result|3
+convert the units and show the value|3
+translate the text then copy to clipboard|2
+read the document and summarize it|2
+proofread the paper and fix errors|2
+write a draft and send for review|2
+design the logo and show the mockups|2
+code the feature and run the tests|2
+debug the code then deploy the fix|2
+monitor the logs and check for errors|2
+optimize the site and improve speed|2
+publish the post and share on twitter|2
+advertise the brand and reach the users|2
+analyze the market and find the niche|2
+forecast the sales and set the budget|2
+hire the agent and assign the task|2
+manage the team and lead the group|2
+delegate the work and track progress|2
+report the status and meet the deadline|2
+present the idea and get the approval|2
+negotiate the deal and sign the contract|2
+fund the project and start the build|2
+deliver the product and get feedback|2
+survey the users and improve the app|2
+support the customers and fix issues|2
+train the staff and update the manual|2
+recruit the talent and grow the company|2
+expand the reach and enter new market|2
+secure the funding and launch the startup|2
+exit the venture and harvest the gain|2
+set a timer|-1
+remind me |-1
+stop the watch|-1
+save the file|-1
+delete this|-1
+calculate 2+2|-1
+translate hello|-1
+check my tasks|-1
+open calendar|-1
+new meeting|-1
+how are you? i am fine|2
+what is that? it looks big|2
+stop that! you are hurting me|1
+go away. i want to be alone|1
+look there! a shooting star|1
+is it done? check the status|2
+who are they? find out now|2
+wait here. i will be back|1
+help me! i am stuck|1
+why me? it is unfair|1
+where is it? search again|2
+shut up! you are loud|1
+hello world. let's start coding|1
+may you please do your homework? its been due for 5 days|5
+where is the fire? find the exit|3
+is it a bird? is it a plane|3
+what a day! i am exhausted|2
+don't do that. it is dangerous|2
+hurry up! we are late|1
+watch out! a car is coming|1
+listen here. i have an idea|1
+see you later. have a good day|2
+nice to meet you. what is your name|3
+good luck! you can do it|1
+well done! that was great|1
+excuse me. do you have the time|2
+sorry. i didn't mean it|0
+thanks. i appreciate it|0
+of course. anything for you|1
+i see. let me think|1
+exactly! that is what I meant|0
+certainly. i will do it|1
+maybe. i am not sure|0
+probably. check it out|0
+definitely! let's go|0
+no way. that's impossible|1
+you bet. i am ready|1
+absolutely. let's begin|0
+fair enough. i agree|1
+come on! try harder|1
+get out. now|1
+run! the police are here|0
+stay! it is cold|0
+jump! avoid the hole|0
+duck! something is flying|0
+hide! they are looking|0
+shhh! keep quiet|0
+ouch! that hurts|0
+wow! that is amazing|0
+phew! that was close|0
+yay! we won|0
+oops! i dropped it|0
+hey! look at me|0
+hi. how are you|0
+bye. see you|0
+yes. i will|0
+no. i won't|0
+maybe? check it|0
+sure! why not|0
+really? that's cool|0
+please. help me|0
+thanks? i guess|0
+turn on the lights, then play music|3
+open the window; let the air in|2
+i called him, but he didn't answer|3
+it was raining, yet we went out|3
+she was tired, so she went to bed|3
+i like tea, while he likes coffee|3
+he is nice, although he is quiet|3
+if you see him, tell him i said hi|3
+since it is late, let's go home|3
+because i love you, i help you|3
+unless it is free, i don't want it|3
+provided that you pay, i will work|3
+as long as you stay, i am happy|4
+even if it kills me, i will finish|4
+whether you like it or not, it happens|4
+wherever you go, i will follow|3
+whenever you call, i will answer|3
+however it works, fix it|2
+whatever occurs, stay calm|2
+whichever you choose, take it|2
+whoever wins, we celebration|2
+hello!|-1
+stop.|-1
+why?|-1
+run!|-1
+thanks.|-1
+ready?|-1
+go. |-1
+pardon?|-1
+correct!|-1
+fail.|-1
+turn on the big blue living room lights and play jazz|8
+dim the overhead bedroom lamp then close the heavy curtains|4
+set the kitchen temperature to seventy degrees and start heater|7
+check the front porch security cameras and lock all doors|6
+play the latest rock album by the beatles and show lyrics|7
+what is the current weather in san francisco and the traffic|8
+how is the stock price of google today and the news|8
+find a nearby Italian restaurant with good reviews and book table|8
+set a recurring reminder for every monday and check my mail|7
+create a monthly budget report then share with the boss|5
+calculate the square root of nine and add to ten|7
+translate the entire document to french and email it|6
+turn on the coffee machine in the kitchen and wake me|7
+adjust the back yard sprinklers and water the green lawn|5
+open the heavy wooden garage door and turn on lights|6
+lock the master safe in the basement and hide the key|7
+check the noisy air conditioner and report the problem at once|4
+stop the loud music in the living room and sleep|7
+activate the full house security mode and alert the police|6
+deactivate the guest bedroom motion sensor and open the window|6
+turn on the blue lights and play rock|3
+turn on the red lights and play jazz|3
+turn on the green lights and play pop|3
+turn on the yellow lights and play classical|3
+turn on the bright lights and play metal|3
+turn on the soft lights and play ambient|3
+turn on the dark lights and play techno|3
+turn on the lamp and start the timer|3
+turn off the lamp and stop the timer|3
+open the door and lock the gate|2
+close the door and unlock the gate|2
+activate the fan and turn on the ac|2
+deactivate the fan and turn off the ac|2
+start the wash and set the heat|2
+stop the wash and check the level|2
+turn on the floor lamp and turn off the ceiling fan|4
+turn on the ceiling fan and turn off the floor lamp|4
+open the left window and close the right window|3
+open the right window and close the left window|3
+set the clock to noon and set the alarm|4
+set the alarm for noon and set the clock|4
+turn on the heater because it is cold|3
+turn off the heater because it is hot|3
+open the window because it is stuffy|3
+close the window because it is noisy|3
+yes sir|-1
+no thanks|-1
+maybe later|-1
+i don't know|-1
+what?|-1
+who?|-1
+where?|-1
+when?|-1
+why?|-1
+how?|-1
+stop|-1
+start|-1
+go|-1
+wait|-1
+listen|-1
+look|-1
+turn on the lights and play music|3
+turn on the lights play music|3 # Implicit split
+turn off the lights and stop music|3
+turn off the lights stop music|3 # Implicit split
+activate the security system and lock the door|3
+activate the security system lock the door|3 # Implicit split
+deactivate security and open the gate|2
+open the curtains and let in the light|2
+open the curtains let in the light|2 # Implicit split
+close the blinds and turn on the lamp|2
+close the blinds turn on the lamp|2 # Implicit split
+turn on the ac and set to 70|3
+turn on the ac set to 70|3 # Implicit split
+turn off the furnace and open the window|3
+turn off the furnace open the window|3 # Implicit split
+lock the front door and arm the alarm|3
+lock the front door arm the alarm|3 # Implicit split
+unlock the back door and turn on porch lights|3
+unlock the back door turn on porch lights|3 # Implicit split
+raise the thermostat and close the curtains|2
+raise the thermostat close the curtains|2 # Implicit split
+lower the temperature then turn off the fan|2
+lower the temperature turn off the fan|2 # Implicit split
+brighten the living room and start the fireplace|4
+dim the bedroom lights and play soft music|3
+dim the bedroom lights play soft music|3 # Implicit split
+check the kitchen lights and turn them off|3
+check the kitchen lights turn them off|3 # Implicit split
+set the coffee maker and wake me up|3
+set the coffee maker wake me up|3 # Implicit split
+start the microwave and set a timer|2
+start the microwave set a timer|2 # Implicit split
+stop the dishwasher and open the door|2
+stop the dishwasher open the door|2 # Implicit split
+vacuum the hallway and mop the kitchen|2
+vacuum the hallway mop the kitchen|2 # Implicit split
+clean the pool and check the filter|2
+clean the pool check the filter|2 # Implicit split
+turn on the kitchen light and turn off the oven|4
+turn on the kitchen light turn off the oven|4 # Implicit split
+adjust the thermostat to 22 then start the heater|5
+open the master bedroom curtains and play relaxing jazz|5
+close the side window while you lock the garage|3
+close the side window you lock the garage|3 # Implicit split
+turn on the humidifer as well as the air purifier|4
+check the basement humidity and start the dehumidifier|3
+check the basement humidity start the dehumidifier|3 # Implicit split
+raise the blinds to fifty percent and turn on lights|6
+lower the garage door then activate the cameras|3
+lower the garage door activate the cameras|3 # Implicit split
+open the mailbox and check for new mail|2
+open the mailbox check for new mail|2 # Implicit split
+close the gate and release the dogs|2
+close the gate release the dogs|2 # Implicit split
+turn on the smart plug and start the kettle|4
+turn on the smart plug start the kettle|4 # Implicit split
+turn off the power strip then check the fuse|4
+turn off the power strip check the fuse|4 # Implicit split
+activate the irrigation system and water the lawn|3
+activate the irrigation system water the lawn|3 # Implicit split
+deactivate the sprinklers then mow the grass|2
+deactivate the sprinklers mow the grass|2 # Implicit split
+turn on the fountain and brighten the patio|3
+turn on the fountain brighten the patio|3 # Implicit split
+turn off the pool lights and cover the pool|4
+turn off the pool lights cover the pool|4 # Implicit split
+open the attic vents and turn on the fan|3
+open the attic vents turn on the fan|3 # Implicit split
+close the basement door and lock it|3
+close the basement door lock it|3 # Implicit split
+set the dinner scene and play soft music|3
+set the dinner scene play soft music|3 # Implicit split
+activate the party mode and turn on strobe lights|3
+activate the party mode turn on strobe lights|3 # Implicit split
+brighten the hallway and dim the nursery|2
+brighten the hallway dim the nursery|2 # Implicit split
+dim the deck lights then start the grill|3
+dim the deck lights start the grill|3 # Implicit split
+turn on the pathway lights and unlock the shed|4
+turn on the pathway lights unlock the shed|4 # Implicit split
+turn off the backyard spots and lock the gate|4
+turn off the backyard spots lock the gate|4 # Implicit split
+check the smart lock and notify me|3
+check the smart lock notify me|3 # Implicit split
+set the porch lights to red and play spooky sounds|6
+lower the kitchen blinds and turn on the stove|3
+lower the kitchen blinds turn on the stove|3 # Implicit split
+raise the skylight and check the weather|2
+raise the skylight check the weather|2 # Implicit split
+open the pantry and add milk to list|2
+open the pantry add milk to list|2 # Implicit split
+close the fridge door and start the timer|3
+close the fridge door start the timer|3 # Implicit split
+turn on the electric blanket and dim the lights|4
+turn on the electric blanket dim the lights|4 # Implicit split
+turn off the bread maker and open the lid|4
+turn off the bread maker open the lid|4 # Implicit split
+activate the vacuum and clean the rug|2
+activate the vacuum clean the rug|2 # Implicit split
+stop the robot and return to base|2
+stop the robot return to base|2 # Implicit split
+check the battery level and charge the device|3
+check the battery level charge the device|3 # Implicit split
+set the volume to ten and play news|4
+set the volume to ten play news|4 # Implicit split
+brighten the display and open the dashboard|2
+brighten the display open the dashboard|2 # Implicit split
+dim the screen then start the video|2
+dim the screen start the video|2 # Implicit split
+turn on the projector and lower the screen|3
+turn on the projector lower the screen|3 # Implicit split
+turn off the monitor and lock the pc|3
+turn off the monitor lock the pc|3 # Implicit split
+open the curtains wide and wake me up|3
+open the curtains wide wake me up|3 # Implicit split
+close the shades and turn on movies|2
+close the shades turn on movies|2 # Implicit split
+raise the desk and start the work timer|2
+raise the desk start the work timer|2 # Implicit split
+lower the seat and play racing game|2
+lower the seat play racing game|2 # Implicit split
+activate the fan and open the door|2
+activate the fan open the door|2 # Implicit split
+deactivate the heater and close the window|2
+deactivate the heater close the window|2 # Implicit split
+turn on the shower and set the heat|3
+turn on the shower set the heat|3 # Implicit split
+turn off the tap then check the level|3
+turn off the tap check the level|3 # Implicit split
+open the medicine cabinet and find the bandage|3
+open the medicine cabinet find the bandage|3 # Implicit split
+close the laundry door and start the wash|3
+close the laundry door start the wash|3 # Implicit split
+set the dryer to high and start the cycle|5
+turn on the garage lights and check the bike|4
+turn on the garage lights check the bike|4 # Implicit split
+turn off the yard lights then go to sleep|4
+turn off the yard lights go to sleep|4 # Implicit split
+lock the pet door and turn on the camera|3
+lock the pet door turn on the camera|3 # Implicit split
+unlock the guest house and notify the friend|3
+unlock the guest house notify the friend|3 # Implicit split
+activate the safe and hide the jewels|2
+activate the safe hide the jewels|2 # Implicit split
+check the doorbell and show the feed|2
+check the doorbell show the feed|2 # Implicit split
+turn on the espresso machine and grab a cup|4
+turn on the espresso machine grab a cup|4 # Implicit split
+turn off the grinder then start the pour|3
+turn off the grinder start the pour|3 # Implicit split
+open the wine cooler and pick a bottle|3
+open the wine cooler pick a bottle|3 # Implicit split
+close the safe and forget the code|2
+close the safe forget the code|2 # Implicit split
+raise the flag and play the anthem|2
+raise the flag play the anthem|2 # Implicit split
+lower the mast and drop the sail|2
+lower the mast drop the sail|2 # Implicit split
+activate the engine and start the journey|2
+activate the engine start the journey|2 # Implicit split
+stop the car and park the vehicle|2
+stop the car park the vehicle|2 # Implicit split
+check the tire pressure and refill the air|3
+check the tire pressure refill the air|3 # Implicit split
+set the destination and start the navigation|2
+set the destination start the navigation|2 # Implicit split
+turn on the blinker and turn the wheel|3
+turn on the blinker turn the wheel|3 # Implicit split
+turn off the hazard lights and speed up|4
+turn off the hazard lights speed up|4 # Implicit split
+open the hood and check the oil|2
+open the hood check the oil|2 # Implicit split
+close the trunk and driving away|2
+close the trunk driving away|2 # Implicit split
+lock the steering and exit the cab|2
+lock the steering exit the cab|2 # Implicit split
+unlock the glovebox and find the map|2
+unlock the glovebox find the map|2 # Implicit split
+activate the wipers and clean the glass|2
+activate the wipers clean the glass|2 # Implicit split
+deactivate the cruise control and brake slowly|3
+deactivate the cruise control brake slowly|3 # Implicit split
+turn on the high beams and watch the road|4
+turn on the high beams watch the road|4 # Implicit split
+turn off the fog lights then slow down|4
+turn off the fog lights slow down|4 # Implicit split
+open the sunroof and enjoy the breeze|2
+open the sunroof enjoy the breeze|2 # Implicit split
+close the window and block the noise|2
+close the window block the noise|2 # Implicit split
+raise the window and stay inside|2
+raise the window stay inside|2 # Implicit split
+lower the guard and let them in|2
+lower the guard let them in|2 # Implicit split
+turn on the lights|-1
+shut the front door|-1
+lock the gate|-1
+open the window|-1
+is the light on|-1
+check the temperature|-1
+set AC to 75|-1
+dim the lights|-1
+activate party mode|-1
+stop the vacuum|-1
+play the song and show the lyrics|2
+play the song show the lyrics|2 # Implicit split
+pause the video and answer the phone|2
+pause the video answer the phone|2 # Implicit split
+skip this track and play the next one|3
+rewind ten seconds and listen again|2
+rewind ten seconds listen again|2 # Implicit split
+fast forward to the end and stop|4
+fast forward to the end stop|4 # Implicit split
+shuffle the playlist and start the music|3
+search for beatles and play yesterday|3
+find the rock station and set volume to 5|3
+find the rock station set volume to 5|3 # Implicit split
+show the movie and grab the popcorn|2
+show the movie grab the popcorn|2 # Implicit split
+stop the podcast and save the position|2
+stop the podcast save the position|2 # Implicit split
+resume the stream and turn up the volume|3
+play the jazz channel and dim the lights|3
+play the jazz channel dim the lights|3 # Implicit split
+search for tutorials and open the first one|3
+find my favorites and play them all|3
+skip the intro and watch the show|2
+skip the intro watch the show|2 # Implicit split
+rewind the tape and record the audio|3
+record the program and set a timer|3
+play the next episode and turn off the lights|3
+play the next episode turn off the lights|3 # Implicit split
+pause the live show and go to kitchen|4
+stop the recording and upload to cloud|3
+play the latest news and read the weather|3
+play the latest news read the weather|3 # Implicit split
+search for recipes and show the video|3
+find the album and add to queue|2
+find the album add to queue|2 # Implicit split
+play chill beats and start my study session|2
+play chill beats start my study session|2 # Implicit split
+resume the audiobook then set a sleep timer|2
+resume the audiobook set a sleep timer|2 # Implicit split
+pause the music while I take this call|2
+pause the music I take this call|2 # Implicit split
+skip the commercials and get back to the show|2
+skip the commercials get back to the show|2 # Implicit split
+shuffle my liked songs and turn on shuffle|3
+shuffle my liked songs turn on shuffle|3 # Implicit split
+search for comedy and show me the list|2
+search for comedy show me the list|2 # Implicit split
+find the radio station then save to presets|3
+find the radio station save to presets|3 # Implicit split
+recommend a movie and start the trailer|2
+recommend a movie start the trailer|2 # Implicit split
+show me the cast and read the bio|3
+show me the cast read the bio|3 # Implicit split
+play the trailer then buy the ticket|2
+play the trailer buy the ticket|2 # Implicit split
+search for artists and follow the top one|2
+search for artists follow the top one|2 # Implicit split
+find the concert then book a seat|2
+find the concert book a seat|2 # Implicit split
+play the live performance and cast to tv|3
+play the live performance cast to tv|3 # Implicit split
+pause the slideshow and zoom in|2
+pause the slideshow zoom in|2 # Implicit split
+resume the playback then check the time|2
+resume the playback check the time|2 # Implicit split
+stop the music because i am tired|2
+stop the music i am tired|2 # Implicit split
+play white noise and set it to low|2
+play white noise set it to low|2 # Implicit split
+search for a podcast then download it|3
+search for a podcast download it|3 # Implicit split
+find a new series and start watching|3
+find a new series start watching|3 # Implicit split
+skip the boring part and see the climax|3
+skip the boring part see the climax|3 # Implicit split
+shuffle the tracks as well as the albums|2
+play the playlist and repeat the song|2
+play the playlist repeat the song|2 # Implicit split
+pause the lecture and take a note|2
+pause the lecture take a note|2 # Implicit split
+resume the meeting then share my screen|2
+resume the meeting share my screen|2 # Implicit split
+stop the stream and clear the cache|2
+stop the stream clear the cache|2 # Implicit split
+play the symphony and close my eyes|2
+play the symphony close my eyes|2 # Implicit split
+search for a game and download the demo|3
+search for a game download the demo|3 # Implicit split
+find a movie then check the ratings|2
+find a movie check the ratings|2 # Implicit split
+recommend a book and add to wishlist|2
+recommend a book add to wishlist|2 # Implicit split
+show the map and find the location|2
+show the map find the location|2 # Implicit split
+play the video and maximize the screen|2
+play the video maximize the screen|2 # Implicit split
+pause the game then save the progress|2
+pause the game save the progress|2 # Implicit split
+resume the fight and use the special|2
+resume the fight use the special|2 # Implicit split
+stop the race then restart the level|2
+stop the race restart the level|2 # Implicit split
+play the intro and skip the credits|2
+play the intro skip the credits|2 # Implicit split
+search for a song then find the artist|3
+search for a song find the artist|3 # Implicit split
+find the lyrics and sing along|2
+find the lyrics sing along|2 # Implicit split
+recommend a restaurant and show the menu|2
+recommend a restaurant show the menu|2 # Implicit split
+show the photos and start a slideshow|2
+show the photos start a slideshow|2 # Implicit split
+play the audio and record the voice|2
+play the audio record the voice|2 # Implicit split
+pause the track and check the title|2
+pause the track check the title|2 # Implicit split
+resume the loop then change the pitch|2
+resume the loop change the pitch|2 # Implicit split
+stop the noise and listen to silence|2
+stop the noise listen to silence|2 # Implicit split
+play the melody and harmonize with it|2
+play the melody harmonize with it|2 # Implicit split
+search for a trend then join the challenge|3
+search for a trend join the challenge|3 # Implicit split
+find the group and send a message|2
+find the group send a message|2 # Implicit split
+recommend a profile and follow them|2
+recommend a profile follow them|2 # Implicit split
+play some music|-1
+stop the playback|-1
+pause the video|-1
+next track please|-1
+volume up|-1
+mute the audio|-1
+shuffle everything|-1
+find rock music|-1
+what is playing|-1
+show the lyrics|-1
+what is the weather and tell me the time|3
+what is the weather tell me the time|3 # Implicit split
+how is the traffic and check my schedule|3
+how is the traffic check my schedule|3 # Implicit split
+who is the winner and what is the score|3
+who is the winner what is the score|3 # Implicit split
+where is the library and find the hours|3
+where is the library find the hours|3 # Implicit split
+what is the date and what day is it|3
+what is the date what day is it|3 # Implicit split
+check the gold price and show the chart|3
+check the gold price show the chart|3 # Implicit split
+who wrote the book and tell me the plot|3
+who wrote the book tell me the plot|3 # Implicit split
+how far is mars and what is the gravity|3
+how far is mars what is the gravity|3 # Implicit split
+what is my balance and check the transactions|3
+what is my balance check the transactions|3 # Implicit split
+who is calling and answer the call|2
+who is calling answer the call|2 # Implicit split
+where am i and show me the map|2
+where am i show me the map|2 # Implicit split
+what is a tree and explain the types|3
+what is a tree explain the types|3 # Implicit split
+check the stocks then read the news|2
+check the stocks read the news|2 # Implicit split
+tell me a joke and make me laugh|3
+tell me a joke make me laugh|3 # Implicit split
+show the news then check the weather|2
+show the news check the weather|2 # Implicit split
+what is for lunch and find a place|3
+what is for lunch find a place|3 # Implicit split
+who is leonardo and show his art|2
+who is leonardo show his art|2 # Implicit split
+how long is the movie and what is the rating|4
+how long is the movie what is the rating|4 # Implicit split
+what is the capital and find the location|3
+what is the capital find the location|3 # Implicit split
+check my emails and reply to john|2
+check my emails reply to john|2 # Implicit split
+search for hotels and book a room|2
+search for hotels book a room|2 # Implicit split
+where is the gas station and how is the price|4
+where is the gas station how is the price|4 # Implicit split
+what is the height of everest and who climbed it|5
+what is the height of everest who climbed it|5 # Implicit split
+what is the dollar rate and check the trend|4
+what is the dollar rate check the trend|4 # Implicit split
+how is the internet and restart the router|3
+how is the internet restart the router|3 # Implicit split
+who is the author then read the summary|3
+who is the author read the summary|3 # Implicit split
+where is my phone and make it ring|3
+where is my phone make it ring|3 # Implicit split
+what is the definition then show examples|3
+what is the definition show examples|3 # Implicit split
+check the sensor and report the value|2
+check the sensor report the value|2 # Implicit split
+tell me the facts and cite the sources|3
+tell me the facts cite the sources|3 # Implicit split
+show the results then sort by date|2
+show the results sort by date|2 # Implicit split
+what is the percentage and calculate the total|3
+what is the percentage calculate the total|3 # Implicit split
+who is the actor and list the movies|3
+who is the actor list the movies|3 # Implicit split
+where is the park and find the entrance|3
+where is the park find the entrance|3 # Implicit split
+what is the speed and record the data|3
+what is the speed record the data|3 # Implicit split
+check the calendar and add an event|2
+check the calendar add an event|2 # Implicit split
+tell me the story and read it slow|3
+tell me the story read it slow|3 # Implicit split
+show the list and select the first|2
+show the list select the first|2 # Implicit split
+what is the difference and explain the reason|3
+what is the difference explain the reason|3 # Implicit split
+who is in charge and contact them|3
+who is in charge contact them|3 # Implicit split
+where is the key and open the box|3
+where is the key open the box|3 # Implicit split
+what is the goal and start the project|3
+what is the goal start the project|3 # Implicit split
+check the status and update the log|2
+check the status update the log|2 # Implicit split
+tell me the truth and don't lie|3
+tell me the truth don't lie|3 # Implicit split
+show the path and lead the way|2
+show the path lead the way|2 # Implicit split
+what is the answer and show the work|3
+what is the answer show the work|3 # Implicit split
+who is the boss and follow the lead|3
+who is the boss follow the lead|3 # Implicit split
+where is the truth and seek it|3
+where is the truth seek it|3 # Implicit split
+what is the meaning and find the purpose|3
+what is the meaning find the purpose|3 # Implicit split
+check the power and turn on backup|2
+check the power turn on backup|2 # Implicit split
+tell me the secret and keep it safe|3
+tell me the secret keep it safe|3 # Implicit split
+show the evidence and prove the point|2
+show the evidence prove the point|2 # Implicit split
+what is the time and set the clock|3
+what is the time set the clock|3 # Implicit split
+who is there and identify yourself|2
+who is there identify yourself|2 # Implicit split
+where is the exit and run to it|3
+where is the exit run to it|3 # Implicit split
+what is the code and enter the system|3
+what is the code enter the system|3 # Implicit split
+check the perimeter and secure the area|2
+check the perimeter secure the area|2 # Implicit split
+tell me the plan and execute it|3
+tell me the plan execute it|3 # Implicit split
+show the way and follow the sign|2
+show the way follow the sign|2 # Implicit split
+what is the move and win the game|3
+what is the move win the game|3 # Implicit split
+who is the best and learn from them|3
+who is the best learn from them|3 # Implicit split
+where is the gold and dig for it|3
+where is the gold dig for it|3 # Implicit split
+what is the law and follow the rules|3
+what is the law follow the rules|3 # Implicit split
+check the map and find the treasure|2
+check the map find the treasure|2 # Implicit split
+tell me the news and read the headline|3
+tell me the news read the headline|3 # Implicit split
+show the chart and analyze the data|2
+show the chart analyze the data|2 # Implicit split
+what is the level and reach the top|3
+what is the level reach the top|3 # Implicit split
+who is the master and ask for help|3
+who is the master ask for help|3 # Implicit split
+where is the light and find the way|3
+where is the light find the way|3 # Implicit split
+what is the weather|-1
+tell me the time|-1
+check the news|-1
+who is that|-1
+how are you|-1
+where am i|-1
+is it raining|-1
+what is my name|-1
+stock price today|-1
+show me the map|-1
+set a timer for five minutes and start it|5
+set a timer for five minutes start it|5 # Implicit split
+remind me at six and set an alarm|3
+remind me at six set an alarm|3 # Implicit split
+create a meeting and invite the team|2
+create a meeting invite the team|2 # Implicit split
+delete the note and clear the trash|2
+delete the note clear the trash|2 # Implicit split
+save the document and close the app|2
+save the document close the app|2 # Implicit split
+print the report and stapled the pages|2
+print the report stapled the pages|2 # Implicit split
+scan the photo and upload to drive|2
+scan the photo upload to drive|2 # Implicit split
+copy the text and paste in word|3
+cut the file and move to desktop|3
+delete the folder and empty the bin|2
+delete the folder empty the bin|2 # Implicit split
+rename the file and save the changes|3
+compress the image and send via email|3
+extract the archive and open the folder|3
+search for the file and find the path|3
+search for the file find the path|3 # Implicit split
+backup the data and shutdown the server|2
+backup the data shutdown the server|2 # Implicit split
+check the tasks and mark as done|2
+check the tasks mark as done|2 # Implicit split
+update the app and restart the phone|2
+update the app restart the phone|2 # Implicit split
+set a reminder and notify me|2
+set a reminder notify me|2 # Implicit split
+cancel the task and stop the process|2
+cancel the task stop the process|2 # Implicit split
+start the timer and focus on work|2
+start the timer focus on work|2 # Implicit split
+add milk to the list and save it|4
+add milk to the list save it|4 # Implicit split
+remove the item then check the total|2
+remove the item check the total|2 # Implicit split
+edit the entry and update the date|2
+edit the entry update the date|2 # Implicit split
+share the file and give permissions|2
+share the file give permissions|2 # Implicit split
+lock the file and set a password|2
+lock the file set a password|2 # Implicit split
+unlock the document and start editing|2
+unlock the document start editing|2 # Implicit split
+archive the old mail and delete Spam|3
+archive the old mail delete Spam|3 # Implicit split
+move the message and tag as urgent|2
+move the message tag as urgent|2 # Implicit split
+sort the list and find the peak|2
+sort the list find the peak|2 # Implicit split
+filter the table and show the sum|2
+filter the table show the sum|2 # Implicit split
+calculate the average and print the result|3
+convert the units and show the value|3
+translate the text then copy to clipboard|2
+translate the text copy to clipboard|2 # Implicit split
+read the document and summarize it|2
+read the document summarize it|2 # Implicit split
+proofread the paper and fix errors|2
+proofread the paper fix errors|2 # Implicit split
+write a draft and send for review|2
+write a draft send for review|2 # Implicit split
+design the logo and show the mockups|2
+design the logo show the mockups|2 # Implicit split
+code the feature and run the tests|2
+code the feature run the tests|2 # Implicit split
+debug the code then deploy the fix|2
+debug the code deploy the fix|2 # Implicit split
+monitor the logs and check for errors|2
+monitor the logs check for errors|2 # Implicit split
+optimize the site and improve speed|2
+optimize the site improve speed|2 # Implicit split
+publish the post and share on twitter|2
+publish the post share on twitter|2 # Implicit split
+advertise the brand and reach the users|2
+advertise the brand reach the users|2 # Implicit split
+analyze the market and find the niche|2
+analyze the market find the niche|2 # Implicit split
+forecast the sales and set the budget|2
+forecast the sales set the budget|2 # Implicit split
+hire the agent and assign the task|2
+hire the agent assign the task|2 # Implicit split
+manage the team and lead the group|2
+manage the team lead the group|2 # Implicit split
+delegate the work and track progress|2
+delegate the work track progress|2 # Implicit split
+report the status and meet the deadline|2
+report the status meet the deadline|2 # Implicit split
+present the idea and get the approval|2
+present the idea get the approval|2 # Implicit split
+negotiate the deal and sign the contract|2
+negotiate the deal sign the contract|2 # Implicit split
+fund the project and start the build|2
+fund the project start the build|2 # Implicit split
+deliver the product and get feedback|2
+deliver the product get feedback|2 # Implicit split
+survey the users and improve the app|2
+survey the users improve the app|2 # Implicit split
+support the customers and fix issues|2
+support the customers fix issues|2 # Implicit split
+train the staff and update the manual|2
+train the staff update the manual|2 # Implicit split
+recruit the talent and grow the company|2
+recruit the talent grow the company|2 # Implicit split
+expand the reach and enter new market|2
+expand the reach enter new market|2 # Implicit split
+secure the funding and launch the startup|2
+secure the funding launch the startup|2 # Implicit split
+exit the venture and harvest the gain|2
+exit the venture harvest the gain|2 # Implicit split
+set a timer|-1
+remind me |-1
+stop the watch|-1
+save the file|-1
+delete this|-1
+calculate 2+2|-1
+translate hello|-1
+check my tasks|-1
+open calendar|-1
+new meeting|-1
+how are you? i am fine|2
+what is that? it looks big|2
+stop that! you are hurting me|1
+go away. i want to be alone|1
+look there! a shooting star|1
+is it done? check the status|2
+who are they? find out now|2
+wait here. i will be back|1
+help me! i am stuck|1
+why me? it is unfair|1
+where is it? search again|2
+shut up! you are loud|1
+hello world. let's start coding|1
+may you please do your homework? its been due for 5 days|5
+where is the fire? find the exit|3
+is it a bird? is it a plane|3
+what a day! i am exhausted|2
+don't do that. it is dangerous|2
+hurry up! we are late|1
+watch out! a car is coming|1
+listen here. i have an idea|1
+see you later. have a good day|2
+nice to meet you. what is your name|3
+good luck! you can do it|1
+well done! that was great|1
+excuse me. do you have the time|2
+sorry. i didn't mean it|0
+thanks. i appreciate it|0
+of course. anything for you|1
+i see. let me think|1
+exactly! that is what I meant|0
+certainly. i will do it|1
+maybe. i am not sure|0
+probably. check it out|0
+definitely! let's go|0
+no way. that's impossible|1
+you bet. i am ready|1
+absolutely. let's begin|0
+fair enough. i agree|1
+come on! try harder|1
+get out. now|1
+run! the police are here|0
+stay! it is cold|0
+jump! avoid the hole|0
+duck! something is flying|0
+hide! they are looking|0
+shhh! keep quiet|0
+ouch! that hurts|0
+wow! that is amazing|0
+phew! that was close|0
+yay! we won|0
+oops! i dropped it|0
+hey! look at me|0
+hi. how are you|0
+bye. see you|0
+yes. i will|0
+no. i won't|0
+maybe? check it|0
+sure! why not|0
+really? that's cool|0
+please. help me|0
+thanks? i guess|0
+turn on the lights, then play music|3
+turn on the lights, play music|3 # Implicit split
+open the window; let the air in|2
+i called him, but he didn't answer|3
+it was raining, yet we went out|3
+she was tired, so she went to bed|3
+i like tea, while he likes coffee|3
+he is nice, although he is quiet|3
+if you see him, tell him i said hi|3
+since it is late, let's go home|3
+because i love you, i help you|3
+unless it is free, i don't want it|3
+provided that you pay, i will work|3
+as long as you stay, i am happy|4
+even if it kills me, i will finish|4
+whether you like it or not, it happens|4
+wherever you go, i will follow|3
+whenever you call, i will answer|3
+however it works, fix it|2
+whatever occurs, stay calm|2
+whichever you choose, take it|2
+whoever wins, we celebration|2
+hello!|-1
+stop.|-1
+why?|-1
+run!|-1
+thanks.|-1
+ready?|-1
+go. |-1
+pardon?|-1
+correct!|-1
+fail.|-1
+turn on the big blue living room lights and play jazz|8
+dim the overhead bedroom lamp then close the heavy curtains|4
+dim the overhead bedroom lamp close the heavy curtains|4 # Implicit split
+set the kitchen temperature to seventy degrees and start heater|7
+check the front porch security cameras and lock all doors|6
+play the latest rock album by the beatles and show lyrics|7
+play the latest rock album by the beatles show lyrics|7 # Implicit split
+what is the current weather in san francisco and the traffic|8
+how is the stock price of google today and the news|8
+find a nearby Italian restaurant with good reviews and book table|8
+set a recurring reminder for every monday and check my mail|7
+create a monthly budget report then share with the boss|5
+calculate the square root of nine and add to ten|7
+translate the entire document to french and email it|6
+turn on the coffee machine in the kitchen and wake me|7
+turn on the coffee machine in the kitchen wake me|7 # Implicit split
+adjust the back yard sprinklers and water the green lawn|5
+open the heavy wooden garage door and turn on lights|6
+lock the master safe in the basement and hide the key|7
+check the noisy air conditioner and report the problem at once|4
+check the noisy air conditioner report the problem at once|4 # Implicit split
+stop the loud music in the living room and sleep|7
+stop the loud music in the living room sleep|7 # Implicit split
+activate the full house security mode and alert the police|6
+deactivate the guest bedroom motion sensor and open the window|6
+turn on the blue lights and play rock|3
+turn on the red lights and play jazz|3
+turn on the green lights and play pop|3
+turn on the yellow lights and play classical|3
+turn on the bright lights and play metal|3
+turn on the soft lights and play ambient|3
+turn on the dark lights and play techno|3
+turn on the lamp and start the timer|3
+turn on the lamp start the timer|3 # Implicit split
+turn off the lamp and stop the timer|3
+turn off the lamp stop the timer|3 # Implicit split
+open the door and lock the gate|2
+open the door lock the gate|2 # Implicit split
+close the door and unlock the gate|2
+close the door unlock the gate|2 # Implicit split
+activate the fan and turn on the ac|2
+activate the fan turn on the ac|2 # Implicit split
+deactivate the fan and turn off the ac|2
+deactivate the fan turn off the ac|2 # Implicit split
+start the wash and set the heat|2
+start the wash set the heat|2 # Implicit split
+stop the wash and check the level|2
+stop the wash check the level|2 # Implicit split
+turn on the floor lamp and turn off the ceiling fan|4
+turn on the floor lamp turn off the ceiling fan|4 # Implicit split
+turn on the ceiling fan and turn off the floor lamp|4
+turn on the ceiling fan turn off the floor lamp|4 # Implicit split
+open the left window and close the right window|3
+open the left window close the right window|3 # Implicit split
+open the right window and close the left window|3
+open the right window close the left window|3 # Implicit split
+set the clock to noon and set the alarm|4
+set the clock to noon set the alarm|4 # Implicit split
+set the alarm for noon and set the clock|4
+set the alarm for noon set the clock|4 # Implicit split
+turn on the heater because it is cold|3
+turn on the heater it is cold|3 # Implicit split
+turn off the heater because it is hot|3
+turn off the heater it is hot|3 # Implicit split
+open the window because it is stuffy|3
+close the window because it is noisy|3
+yes sir|-1
+no thanks|-1
+maybe later|-1
+i don't know|-1
+what?|-1
+who?|-1
+where?|-1
+when?|-1
+why?|-1
+how?|-1
+stop|-1
+start|-1
+go|-1
+wait|-1
+listen|-1
+look|-1
+play rock and roll|-1
+i want fish and chips|-1
+search for salt and pepper|-1
+stop and stare|-1
+up and down|-1
+black and white|-1
+buy milk and bread|-1
+open mac and cheese|-1
+turn on the television and radio|3
+lock the door and window|2
+it is hot here open window|3 # Hidden gap
+i am bored play movie|2 # Emotion gap
+lights on music play|1 # Grammar-less split
+check weather set alarm|1 # Double action gap
+good morning turn on the coffee maker|1
+play some rock and roll music|-1
+let's go to mac and cheese|-1
+search for salt and pepper|-1
+i need fish and chips for dinner|-1
+tell me about black and white photography|-1
+up and down training session|-1
+stop and stare at the stars|-1
+hide and seek is fun|-1
+the cat and mouse game|-1
+bread and butter is simple|-1
+day and night cycle|-1
+hot and cold water taps|-1
+left and right indicators|-1
+north and south pole|-1
+east and west side|-1
+it is hot here open the window|3
+i am bored play a movie|2
+lights on music play|1
+it is dark activate lamps|2
+too loud lower volume|1
+check weather set an alarm|1
+door open lock it|1
+gate open close it|1
+good morning start the kettle|1
+i am home brighten hallway|2
+goodnight lock front door|0
+save document close app|1
+print report staple pages|1
+scan photo upload drive|1
+copy text paste words|1
+search file find path|1
+update app restart phone|1
+cancel task stop process|1
+start timer focus work|1
+add milk save list|1
+remove item check total|1
+edit entry update date|1
+share file give permissions|1
+lock file set password|1
+unlock document start editing|1
+archive mail delete spam|1
+move message tag urgent|1
+sort list find peak|1
+filter table show sum|1
+calculate average print result|1
+convert units show value|1
+translate text copy clipboard|1
+read document summarize it|1
+proofread paper fix errors|1
+write draft send review|1
+design logo show mockups|1
+code feature run tests|1
+debug code deploy fix|1
+monitor logs check errors|1
+optimize site improve speed|1
+publish post share twitter|1
+advertise brand reach users|1
+analyze market find niche|1
+forecast sales set budget|1
+hire agent assign task|1
+manage team lead group|1
+delegate work track progress|1
+report status meet deadline|1
+present idea get approval|1
+negotiate deal sign contract|1
+fund project start build|1
+deliver product get feedback|1
+survey users improve app|1
+support customers fix issues|1
+train staff update manual|1
+recruit talent grow company|1
+expand reach enter market|1
+secure funding launch startup|1
+exit venture harvest gain|1
+trial and error | -1
+ups and downs | -1
+safe and sound | -1
+more or less | -1
+back and forth | -1
+black and white | -1
+rain or shine | -1
+sooner or later | -1
+give and take | -1
+hide and seek | -1
+bits and pieces | -1
+now and then | -1
+sick and tired | -1
+peace and quiet | -1
+spick and span | -1
+odds and ends | -1
+pros and cons | -1
+law and order | -1
+lost and found | -1
+neat and tidy | -1
+thunder and lightning | -1
+wear and tear | -1
+heart and soul | -1
+blood and sweat | -1
+bread and butter | -1
+hammer and sickle | -1
+bow and arrow | -1
+knife and fork | -1
+salt and pepper | -1
+bacon and eggs | -1
+mac and cheese | -1
+fish and chips | -1
+peanut butter and jelly | -1
+cookies and cream | -1
+gin and tonic | -1
+rum and coke | -1
+oil and water | -1
+supply and demand | -1
+cause and effect | -1
+hit and run | -1
+stop and go | -1
+search and rescue | -1
+rise and shine | -1
+cut and paste | -1
+copy and paste | -1
+lock and key | -1
+above and beyond | -1
+fast and furious | -1
+rough and tumble | -1
+short and sweet | -1
+dead and buried | -1
+pure and simple | -1
+null and void | -1
+far and wide | -1
+neck and neck | -1
+high and dry | -1
+thick and thin | -1
+alive and kicking | -1
+bright and early | -1
+checks and balances | -1
+divide and conquer | -1
+facts and figures | -1
+hustle and bustle | -1
+leaps and bounds | -1
+pick and choose | -1
+rules and regulations | -1
+slow and steady | -1
+toss and turn | -1
+checks and balances | -1
+by and large | -1
+first and foremost | -1
+ins and outs | -1
+part and parcel | -1
+ways and means | -1
+tooth and nail | -1
+one and all | -1
+up and away | -1
+rock and roll | -1
+rhythm and blues | -1
+country and western | -1
+jazz and blues | -1
+search and destroy | -1
+black and tan | -1
+day and night | -1
+body and soul | -1
+shoes and socks | -1
+coat and tie | -1
+suit and tie | -1
+bed and breakfast | -1
+soap and water | -1
+milk and honey | -1
+fire and ice | -1
+sweet and sour | -1
+hot and cold | -1
+left and right | -1
+up and down | -1
+in and out | -1
+on and off | -1
+yes and no | -1
+coffee is ready notify me | 2
+it is dark lights on | 2
+battery low save work | 1
+mail arrived check box | 1
+phone ringing answer it | 1
+laundry finished move it | 1
+garage open close it | 1
+door unlocked lock it | 1
+temp high start ac | 1
+baby crying check camera | 1
+oven hot turn off | 1
+meeting started join now | 1
+water boiling stop stove | 1
+sun is up open blinds | 3
+it is raining close window | 2
+car is home open gate | 2
+food is cold heat it | 3
+movie started dim lights | 1
+guest arrived open door | 1
+trash full empty it | 1
+cat is hungry feed it | 3
+sensor triggered alert police | 1
+leak detected shut valve | 1
+fire detected run alarm | 1
+intruder spotted lock house | 1
+time is up stop task | 2
+work finished go sleep | 1
+session ended log out | 1
+printer done fetch paper | 1
+download finished open file | 1
+screen dark brighten it | 1
+volume loud turn down | 1
+music soft turn up | 1
+game over restart level | 1
+boss calling answer phone | 1
+wife calling stop game | 1
+timer ended stop beep | 1
+light is green drive car | 3
+light is red stop car | 3
+sky is dark turn on spots | 3
+it is humid start dryer | 3
+dirt detected start vacuum | 1
+air is dry start humidifier | 3
+windows open close them | 1
+iron is hot be careful | 2
+milk is empty add to list | 2
+bread is gone buy more | 2
+fridge is open close door | 2
+safe is open lock it | 2
+plant is dry water it | 3
+dog is barking check porch | 3
+smoke detected start fans | 1
+gas is low find station | 2
+power is out start backup | 3
+system error restart now | 1
+disk full delete files | 1
+update ready install it | 1
+threat detected activate firewall | 1
+input received process data | 1
+output ready show user | 1
+signal weak move closer | 1
+connection lost reconnect now | 1
+battery full unplug charger | 1
+tank empty refill water | 1
+pressure high release valve | 1
+fever detected call doctor | 1
+child home open door | 1
+curtains closed open them | 1
+floor dirty mop it | 1
+carpet messy vacuum it | 1
+mirror fogged clean it | 1
+trash stinks take it out | 2
+sink full wash dishes | 1
+bed unmade fix it | 1
+homework done play games | 1
+exam tomorrow start study | 1
+vacation starts pack bags | 1
+flight delayed check status | 1
+train arriving get ready | 1
+taxi waiting go outside | 1
+package delivered bring inside | 1
+fence broken fix it | 1
+light broken replace bulb | 1
+drain clogged call plumber | 1
+lock stuck use oil | 1
+key missing find it | 1
+glasses dirty clean them | 1
+hair long cut it | 1
+beard messy shave it | 1
+shirt wrinkled iron it | 1
+shoes muddy clean them | 1
+wallet empty get cash | 1
+stomach hurts take medicine | 1
+head aches turn off lights | 2
+throat dry drink water | 2
+eyes tired close them | 1
+feet sore sit down | 1
+hands dirty wash them | 1
+turn on lights and play music | 3
+lock the door then go home | 3
+clean the room but leave books | 3
+watch the stove while i sleep | 3
+check the mail and bring it | 3
+set the alarm then sleep well | 3
+lower the volume but dont mute | 3
+record the show while i work | 3
+open the fridge and get milk | 3
+close the gate then lock it | 3
+search for recipes but skip sweets | 3
+read the news while you eat | 4
+call the police and hide now | 3
+stop the car then get out | 3
+check the price but dont buy | 3
+keep the light while i read | 3
+open the app and log in | 3
+close the file then save it | 3
+find the address but dont call | 3
+track the phone while it moves | 3
+add the item and check out | 3
+remove the tag then wear it | 3
+fix the pipe but be careful | 3
+cook the rice while you wait | 3
+set the table and serve food | 3
+clear the desk then start work | 3
+edit the photo but keep original | 3
+sync the data while i watch | 3
+print the page and sign it | 3
+fold the paper then mail it | 3
+draft the letter but dont send | 3
+wait for help while you stay | 3
+unlock the phone and check texts | 3
+charge the laptop then use it | 3
+mute the mic but keep video | 3
+stream the audio while you exercise | 3
+buy the ticket and go inside | 3
+pick the seat then sit down | 3
+read the label but dont open | 3
+pour the wine while i cook | 3
+wash the fruit and eat it | 3
+peel the orange then slice it | 3
+fry the egg but dont burn | 3
+boil the water while i prep | 3
+shred the paper and throw away | 3
+pack the box then tape it | 3
+move the chair but dont scratch | 3
+dust the shelf while you clean | 3
+mop the floor and let dry | 3
+sweep the porch then rest now | 3
+brush your hair but dont pull | 3
+wash your face while you can | 3
+paint the wall and wait hour | 3
+sand the wood then stain it | 3
+measure the length but dont cut | 3
+hold the ladder while i climb | 3
+plant the seeds and water them | 3
+pull the weeds then fertilize them | 3
+cut the grass but keep high | 3
+trim the hedge while i watch | 3
+fix the roof and check leaks | 3
+clean the gutter then check pipes | 3
+wash the window but dont streak | 3
+scrub the tub while you shower | 3
+wipe the table and set plates | 3
+vacuum the rug then empty bin | 3
+sort the laundry but skip whites | 3
+dry the clothes while i nap | 3
+iron the shirt and hang it | 3
+fold the towel then stack it | 3
+check the oven but dont open | 3
+stir the soup while it boils | 3
+bake the cake and let cool | 3
+ice the cupcake then eat it | 3
+brew the coffee but no sugar | 3
+boil the tea while i wait | 3
+fill the kettle and start it | 3
+plug the lamp then turn on | 3
+fix the socket but cut power | 3
+test the bulb while you stand | 3
+adjust the mirror and check view | 3
+check the tires then start car | 3
+buckle the belt but dont pull | 3
+drive the route while i sleep | 3
+navigate the turn and stay slow | 3
+park the car then lock it | 3
+open the trunk and take bags | 3
+close the hood then drive off | 3
+check the oil but dont spill | 3
+refill the tank while we stop | 3
+find a spot and park there | 3
+pay the toll then continue driving | 3
+check the map but stay focused | 3
+follow the sign while you drive | 3
+turn the wheel and stay straight | 3
+brake the car then stop here | 3
+accelerate the speed but stay safe | 3
+watch the road while i talk | 3
+signal the turn and move left | 3
+check the blindspot then merge now | 3
+dim the highbeams but keep lights | 3
+before you go lock the door | 3
+after you eat wash the dishes | 3
+if it rains close the window | 3
+when the light turns red stop | 4
+before you sleep set the alarm | 3
+after the movie turn on lights | 3
+if the baby wakes up call | 5
+when the timer ends stop stove | 4
+before you leave check the stove | 3
+after the game go to bed | 3
+if the phone rings answer it | 4
+when the sun sets close blinds | 4
+before you drive check the oil | 3
+after the gym take a shower | 3
+if the water boils turn off | 4
+when the mail comes bring it | 4
+before the meeting start the zoom | 3
+after the call save the notes | 3
+if the internet fails restart router | 4
+when the cat meows feed it | 4
+before you shop check the list | 3
+after you work rest a bit | 3
+if the car starts drive away | 4
+when the bell rings open door | 4
+before you paint clean the wall | 3
+after you drill insert the screw | 3
+if the wood splits stop now | 4
+when the glue dries sand it | 4
+before you spray wear a mask | 3
+after you saw clear the dust | 3
+if the pipe leaks call plumber | 4
+when the power returns check pc | 4
+before the winter buy a heater | 3
+after the storm check the roof | 3
+if the tree falls call city | 4
+when the snow melts shovel it | 4
+before you swim put on sunscreen | 3
+after you swim dry yourself off | 3
+if the pool is cold heat | 5
+when the sun is out play | 5
+before you hike pack some water | 3
+after you hike rest your legs | 3
+if the trail is blocked return | 5
+when the peak is reached rest | 4
+before you climb check the rope | 3
+after you fall check for bruises | 3
+if the grip is loose hold | 5
+when the wind blows hold hat | 4
+before you jump look down first | 3
+after you land roll your body | 3
+if the floor is wet walk | 5
+when the music stops sit down | 4
+before you sing drink some water | 3
+after you dance take a break | 3
+if the rhythm changes follow it | 4
+when the song ends clap hands | 4
+before you speak think a second | 3
+after you speak listen to them | 3
+if the question is hard skip | 5
+when the answer is found write | 4
+before the exam study the notes | 3
+after the exam forget the stress | 3
+if the grade is good celebrate | 5
+when the results come check them | 4
+before you buy check the price | 3
+after you buy keep the receipt | 3
+if the product is broken return | 5
+when the package arrives open it | 4
+before you cook wash your hands | 3
+after you cook clean the pans | 3
+if the food is spicy drink | 5
+when the meal is done pay | 4
+before you exit turn off ac | 3
+after you exit lock the gate | 3
+if the keys are gone search | 5
+when the light is out sleep | 4
+before the flight check your bags | 3
+after the flight find your taxi | 3
+if the plane is late wait | 5
+when the pilot speaks listen now | 4
+before the trip check the map | 3
+after the trip show the photos | 3
+if the hotel is bad leave | 5
+when the tour starts follow guide | 4
+before the show find your seat | 3
+after the show meet the cast | 3
+if the crowd is loud move | 5
+when the curtain opens watch now | 4
+before you start read the manual | 3
+after you start keep the pace | 3
+if the machine breaks stop it | 4
+when the progress bar finishes exit | 4
+before you code write the logic | 3
+after you code run the tests | 3
+if the bug appears fix it | 4
+when the site is live share | 4
+before the sunset take a photo | 3
+after the sunset watch the stars | 3
+if the moon is full look | 5
+when the morning comes wake up | 4
+turn off the lights and play music then lock the door | 3
+set the alarm then wake me up then make coffee | 2
+check the weather and tell the time and read news | 3
+open the window and let air in then close it | 3
+start the car then drive to work then park car | 3
+call the doctor and book a visit then go there | 3
+find the book and read the chapter then summarize it | 3
+clean the kitchen and mop the floor then rest now | 3
+wash the laundry and dry the clothes then fold them | 3
+search for a movie and watch the trailer then buy | 4
+pick up the kids and go to park then eat | 4
+write the email and check the spelling then send it | 3
+save the document and close the file then exit app | 3
+print the report and staple the pages then deliver it | 3
+scan the image and crop the edges then save it | 3
+backup the data and format the drive then reinstall os | 3
+update the system and restart the phone then check apps | 3
+download the game and install the files then play it | 3
+charge the battery and unplug the cable then go out | 3
+measure the wall and mark the spot then drill | 3
+sand the surface and apply the primer then paint it | 3
+sow the seeds and water the soil then wait | 3
+mow the lawn and trim the edges then clean | 3
+rake the leaves and bag them up then throw | 3
+fix the fence and paint the wood then check | 3
+build the shelf and mount the wall then level | 3
+pack the suitcase and check the list then leave | 3
+book the flight and reserve the hotel then pack | 3
+check the gate and lock the door then alarm | 3
+turn off heater and open the windows then leave house | 3
+brew the tea and add the honey then drink | 3
+boil the water and add the pasta then stir | 3
+slice the bread and toast the pieces then butter | 3
+fry the eggs and toast the bread then serve | 3
+chop the onions and saute the garlic then add | 3
+mix the batter and pour the pan then bake | 3
+wash the fruit and slice the apple then eat | 3
+peel the potato and boil the water then mash | 3
+grind the beans and boil the water then brew | 3
+steer the wheel and push the pedal then drive | 3
+stop the vehicle and pull the brake then exit | 3
+check the blindspot and signal the turn then merge | 3
+slow the car and watch the signs then turn | 3
+find the location and set the route then drive | 3
+buy the groceries and pack the bags then go | 3
+enter the store and find the aisle then shop | 3
+select the item and check the price then pay | 3
+grab the cart and start the shopping then finish | 3
+find the shirt and try it on then buy | 3
+look for shoes and check the size then pay | 3
+go to gym and start the workout then shower | 3
+run the track and lift the weights then rest | 3
+stretch the muscles and start the run then stop | 3
+kick the ball and score a goal then celebrate | 3
+hit the ball and run the base then score | 3
+jump the hurdle and sprint the finish then win | 3
+take the photo and apply the filter then post | 3
+record the video and edit the clips then share | 3
+open the camera and focus the lens then click | 3
+turn on projector and lower the screen then play | 3
+start the pc and open the browser then work | 3
+load the site and read the article then comment | 3
+type the post and add the tags then publish | 3
+open the chat and write the message then send | 3
+call the friend and ask the question then listen | 3
+meet the group and discuss the plan then execute | 3
+finish the task and report the result then rest | 3
+clean the house and do the laundry then sleep | 3
+wake up early and do the yoga then breakfast | 3
+brush your teeth and wash your face then dress | 3
+get the mail and read the letter then reply | 3
+open the gift and show the surprise then thanks | 3
+check the list and cross the items then finish | 3
+study the book and take the notes then exam | 3
+solve the math and check the answer then submit | 3
+write the story and draw the picture then publish | 3
+read the poem and analyze the meaning then write | 3
+watch the sunset and take a photo then go | 3
+look at stars and find the planet then watch | 3
+walk the dog and go to park then back | 3
+feed the cat and clean the box then play | 3
+water the plants and trim the leaves then check | 3
+fix the tap and clean the sink then test | 3
+check the lock and close the shutter then alarm | 3
+set the clock and set the timer then wait | 3
+adjust the chair and sit the desk then code | 3
+open the box and take the tool then fix | 3
+close the window and pull the blind then sleep | 3
+turn off tv and turn on lamp then read | 3
+search for song and play the audio then loop | 3
+find the movie and check the cast then watch | 3
+pause the stream and answer the door then back | 3
+resume the play and turn up volume then enjoy | 3
+skip the intro and watch the episode then finish | 3
+rewind the part and listen again then continue | 3
+fast forward end and see the credits then stop | 3
+shuffle the tracks and play the album then repeat | 3
+sort the files and delete the junk then backup | 3
+clear the cache and update the app then run | 3
+mount the drive and copy the data then eject | 3
+scan the disk and fix the errors then reboot | 3
+verify the user and grant the access then start | 3
+it is a bird and a plane | -1
+this is my heart and soul | -1
+keep it safe and sound | -1
+he is the king and the boss | -1
+i want a black and white photo | -1
+give me the pros and cons | -1
+it is a matter of life and death | -1
+stop the search and rescue mission | -1
+this is the law and order system | -1
+show me the ups and downs chart | -1
+calculate the supply and demand curve | -1
+where is the lost and found box | -1
+this is a bread and butter task | -1
+i am sick and tired of this | -1
+keep the peace and quiet here | -1
+i love rock and roll music | -1
+check the bits and pieces left | -1
+it happens now and then | -1
+we went back and forth on it | -1
+more or less finished |-1
+ready for rain or shine | -1
+do it sooner or later | -1
+this is a give and take world | -1
+play hide and seek with me | -1
+everything is neat and tidy | -1
+we are safe and sound now | -1
+it is null and void today | -1
+spread far and wide | -1
+they are neck and neck in race | -1
+we were left high and dry | -1
+stay through thick and thin | -1
+he is alive and kicking | -1
+be there bright and early | -1
+this is the checks and balances model | -1
+use the divide and conquer strategy | -1
+show me the facts and figures | -1
+escape the hustle and bustle | -1
+improving by leaps and bounds | -1
+dont just pick and choose | -1
+follow the rules and regulations | -1
+slow and steady wins the race | -1
+i will toss and turn tonight | -1
+the gin and tonic is ready | -1
+i want fish and chips for lunch | -1
+pass the salt and pepper please | -1
+i like mac and cheese dinner | -1
+this is a trial and error process | -1
+watch out for the hit and run car | -1
+it is a stop and go traffic | -1
+the bow and arrow is broken | -1
+wear a coat and tie for party | -1
+this is a bed and breakfast hotel | -1
+wash with soap and water only | -1
+the land of milk and honey | -1
+a song of fire and ice | -1
+i want sweet and sour chicken | -1
+the water is hot and cold | -1
+look left and right before crossing | -1
+the ball went up and down | -1
+they went in and out quickly | -1
+the light is on and off | -1
+just say yes and no | -1
+this is a heart and soul project | -1
+bring your shoes and socks | -1
+it is a suit and tie event | -1
+that is the bottom line |-1
+keep it under lock and key | -1
+go above and beyond expectations | -1
+this is a fast and furious ride | -1
+they are rough and tumble kids | -1
+keep it short and sweet | -1
+the case is dead and buried | -1
+it is the pure and simple truth | -1
+that is the one and only way | -1
+spread the word far and wide | -1
+this is a part and parcel deal | -1
+by and large we are done | -1
+first and foremost listen to me | -1
+know the ins and outs of it | -1
+that is the ways and means committee | -1
+fight tooth and nail for it | -1
+welcome one and all to show | -1
+it went up and away into sky | -1
+play some rhythm and blues | -1
+he likes country and western movies | -1
+i love jazz and blues clubs | -1
+it is a search and destroy mission | -1
+i want a black and tan drink | -1
+it works day and night | -1
+someone is at the door show camera | 4
+front door bell rang open it | 3
+baby is crying check nursery | 2
+stove is on turn off | 2
+laundry is ready move it | 2
+dryer is finished empty it | 2
+it is hot start ac | 2
+it is dark lights on | 2
+i am cold heater on | 2
+i am home open gate | 2
+car in driveway open garage | 2
+timer ended stop it | 2
+alarm going off disable it | 3
+coffee is done pour cup | 2
+battery is low charge it | 3
+internet is down restart router | 3
+phone is ringing answer it | 2
+package is here bring inside | 2
+guest is outside let in | 2
+water is boiling stop stove | 2
+cook mac and cheese then play music | 3
+eat fish and chips and watch tv | 3
+play rock and roll then sleep | 4
+get bread and butter then go | 3
+search salt and pepper then cook | 3
+do trial and error then report | 3
+stay safe and sound then call | 3
+go back and forth then decide | 3
+it is rain or shine stay | 4
+eat mac and cheese and relax | 3
+fix the lock and key then | 4
+get peanut butter and jelly then | 4
+read the pros and cons then | 5
+check the bits and pieces then | 5
+it is life and death hurry | 4
+turn on lights then play music and lock door | 3
+open curtains then cook food and brew coffee | 2
+check mail then read news and check weather | 2
+start car then drive home and park car | 2
+save file then close app and shutdown pc | 2
+print report then staple pages and deliver them | 2
+wash laundry then dry clothes and fold them | 2
+search movie then watch trailer and buy ticket | 2
+pick kids then go park and eat pizza | 2
+write email then check spelling and send it | 2
+scan image then crop edges and save file | 2
+backup data then format drive and install os | 2
+update app then restart phone and check logs | 2
+charge battery then unplug cable and go out | 2
+measure wall then mark spot and drill hole | 2
+sand wood then apply primer and paint wall | 2
+sow seeds then water soil and wait weeks | 2
+mow lawn then trim edges and clean yard | 2
+rake leaves then bag them and throw out | 2
+fix fence then paint wood and check gate | 2
+turn on lights then | -1
+and play music | -1
+finally brew coffee | -1
+lights on then | -1
+if it is cold then | 4
+once it is done then | 4
+move the car then | 3
+open the door then | 3
+start the engine then | 3
+wait a minute then | 3
+gue laper pesen gofood | 1
+udah malem matiin lampu | 2
+sumpek banget buka jendela | 2
+ujan nih tutup pintu | 1
+dingin parah nyalain heater | 1
+batre low tolong charge | 1
+ada tamu buka gerbang | 2
+film mulai matiin tv | 1
+berisik banget stop musiknya | 2
+udah pagi bangunin adek | 2
+batre abis colok charger | 2
+makanannya dingin angetin dong | 2
+ada paket check pager | 2
+udah beres beresin kamar | 2
+gelap banget nyalain senter | 2
+i like to play and run | -1
+the lights are on | -1
+it is a long way home | -1
+show me the show | -1
+check the check | -1
+stop the stop | -1
+wait for the wait | -1
+open the open door | -1
+lock the lock | -1
+turn the turn | -1
+play the play | -1
+set the set | -1
+save the save | -1
+call the call | -1
+read the read | -1
+write the write | -1
+search for restaurants and show the map|2
+look for hotels and list the prices|2
+open the garage and turn on lights|3
+close the curtains and lock the doors|3
+start the engine and set the navigation|3
+play rock music and increase the volume|3
+shuffle the tracks and start the party|3
+find my keys and ring the alarm|3
+check the battery and show the status|3
+download the file and open the folder|3
+scan the document and send via email|3
+upload the photo and share with friends|3
+print the report and file the papers|3
+buy some milk and get some eggs|2
+clean the room and do the laundry|3
+wash the dishes and dry them up|3
+cook the dinner and serve the guests|3
+bake a cake and preheat the oven|3
+boil some water and make some tea|3
+brew the coffee and pour into mugs|3
+pour the juice and add some ice|3
+cut the bread and spread some butter|3
+slice the onions and fry them now|3
+peel the potatoes and mash them up|3
+read the news and summary for me|3
+write a blog and post on twitter|3
+create an event and invite the team|3
+schedule a meeting and send the link|3
+join the call and turn on camera|3
+mute the mic and listen to talk|3
+it is cold heater on|2
+i am hungry order pizza|2
+battery low connect charger|1
+door open close it|1
+light dim brighten up|1
+screen dark turn up brightness|2
+signal weak find wifi|2
+water boiling turn off stove|2
+get peanut butter and jelly and jam|4
+order fish and chips and soda|4
+play rock and roll and jazz|4
+check trial and error and success|4
+it is safe and sound and secure|4
+go back and forth and round|4
+turn on lights then play music and finally lock door|2
+open gates and then start car but check oil|1
+search for nearby cafes and show menu then call one|3
+find my phone and ring it and also vibrates|2
+check the weather and tell me then set alarm|3
+clean the lights then lock the timer | 2
+check the document and also brew some map | 2
+raise the playlist and specifically turn on photo | 2
+open the alarm and also shuffle the curtains | 2
+open the curtains and specifically upload the brightness | 2
+raise the volume then check the coffee | 2
+download the reminder and specifically raise the playlist | 2
+turn on emails and specifically download the timer | 2
+raise the timer then scan the emails | 2
+search for event and print the flight | 2
+download the map then also download the photo | 2
+shuffle the music then also play the hotels | 2
+print the restaurants and specifically play the music | 2
+turn on alarm and also shuffle the tea | 2
+set the volume and clean the playlist | 2
+clean the reminder and print the brightness | 2
+check the thermostat and specifically scan the flight | 2
+shuffle the document and also lower the hotels | 2
+print the coffee and print the lights | 2
+print the coffee then play the flight | 2
+lock the curtains and turn on thermostat | 2
+check the blinds then also lower the report | 2
+clean the document and also clean the door | 2
+play the restaurants then search for music | 2
+search for emails then also download the playlist | 2
+download the garage and also turn on alarm | 2
+check the photo and specifically scan the emails | 2
+look for flight and lower the emails | 2
+set the volume and also shuffle the reminder | 2
+turn off timer then lock the restaurants | 2
+set the thermostat and specifically raise the photo | 2
+lock the messages then also upload the door | 2
+turn off news and specifically check the alarm | 2
+scan the playlist and specifically scan the weather | 2
+print the timer and also search for flight | 2
+play the flight and also lock the thermostat | 2
+look for timer then check the event | 2
+shuffle the messages and clean the volume | 2
+set the event then also lower the map | 2
+look for timer then also upload the news | 2
+raise the event and specifically download the document | 2
+play the file and upload the lights | 2
+turn on music then also turn on timer | 2
+play the news and download the volume | 2
+turn off hotels and specifically open the blinds | 2
+play the garage then download the messages | 2
+lower the report and specifically set the volume | 2
+turn on restaurants then turn off garage | 2
+brew some door and scan the music | 2
+lock the photo and also shuffle the restaurants | 2
+look for volume and scan the map | 2
+scan the blinds and also lower the news | 2
+open the door and look for map | 2
+lock the file then also turn off lights | 2
+open the flight and also upload the restaurants | 2
+set the alarm then also check the event | 2
+print the playlist then also lower the lights | 2
+shuffle the curtains and scan the reminder | 2
+download the thermostat and specifically brew some flight | 2
+look for blinds and specifically scan the garage | 2
+clean the blinds then turn on map | 2
+lower the tea then also lower the news | 2
+open the news and lock the hotels | 2
+turn off weather and specifically brew some file | 2
+clean the messages and specifically lower the flight | 2
+upload the music and also open the report | 2
+look for map then shuffle the alarm | 2
+set the news and play the event | 2
+lock the alarm then turn off thermostat | 2
+raise the event then also open the garage | 2
+clean the coffee and upload the volume | 2
+print the photo then look for garage | 2
+turn off report then download the volume | 2
+play the door then shuffle the event | 2
+clean the coffee then print the report | 2
+set the photo and specifically check the document | 2
+look for reminder then also brew some lights | 2
+print the document and lower the volume | 2
+play the map then also open the coffee | 2
+clean the brightness and also shuffle the timer | 2
+raise the report and also turn on map | 2
+shuffle the thermostat then also look for emails | 2
+play the hotels and also turn on thermostat | 2
+download the news and specifically download the file | 2
+shuffle the garage then play the playlist | 2
+clean the map then brew some playlist | 2
+set the music and also download the map | 2
+upload the file then also turn on blinds | 2
+play the photo and also brew some lights | 2
+lower the event and also lock the volume | 2
+check the messages then turn on lights | 2
+raise the timer and brew some event | 2
+play the event and specifically play the report | 2
+turn on hotels and also search for map | 2
+turn on event then lock the timer | 2
+lock the weather and turn off coffee | 2
+raise the report and specifically clean the map | 2
+scan the file then scan the timer | 2
+search for flight then shuffle the report | 2
+print the coffee and specifically check the door | 2
+lower the reminder and specifically print the lights | 2
+clean the weather and specifically turn off messages | 2
+download the coffee then play the thermostat | 2
+raise the emails then download the map | 2
+download the tea then also set the flight | 2
+shuffle the flight and specifically play the garage | 2
+upload the garage and brew some photo | 2
+play the hotels and specifically turn on door | 2
+open the blinds and also search for reminder | 2
+play the map and also clean the thermostat | 2
+turn on file and clean the volume | 2
+lower the playlist and check the report | 2
+turn on flight then play the music | 2
+upload the volume then also clean the coffee | 2
+scan the lights and upload the playlist | 2
+raise the brightness then also download the event | 2
+check the map and specifically play the blinds | 2
+look for file and specifically shuffle the thermostat | 2
+raise the news and specifically search for flight | 2
+open the restaurants and also download the brightness | 2
+download the thermostat and specifically clean the flight | 2
+search for music and brew some playlist | 2
+search for playlist then set the curtains | 2
+print the file then also look for report | 2
+download the coffee then download the tea | 2
+lock the brightness then download the weather | 2
+turn off music and also play the messages | 2
+brew some hotels and clean the map | 2
+set the reminder and specifically play the coffee | 2
+search for timer then also shuffle the door | 2
+look for flight and specifically turn on garage | 2
+check the coffee then turn on music | 2
+print the hotels then upload the weather | 2
+set the volume then also turn on brightness | 2
+download the report and specifically set the hotels | 2
+set the map then also upload the photo | 2
+search for brightness then also look for news | 2
+upload the timer then also set the blinds | 2
+lower the coffee then print the event | 2
+upload the timer then also print the flight | 2
+set the tea then also set the blinds | 2
+turn off brightness and print the thermostat | 2
+print the garage and also raise the photo | 2
+scan the weather then shuffle the flight | 2
+clean the timer and specifically scan the tea | 2
+clean the timer and also lower the blinds | 2
+turn off brightness and turn on reminder | 2
+play the event then also lower the blinds | 2
+scan the brightness and specifically lower the timer | 2
+upload the timer then also search for map | 2
+download the alarm then also shuffle the map | 2
+search for emails and clean the garage | 2
+brew some volume then also print the alarm | 2
+raise the music and check the map | 2
+check the alarm and raise the playlist | 2
+raise the hotels then also upload the alarm | 2
+lower the lights and also check the curtains | 2
+check the curtains and turn off event | 2
+shuffle the file then scan the photo | 2
+turn off map then also print the volume | 2
+open the weather then open the report | 2
+brew some garage then also set the document | 2
+play the volume and specifically lower the garage | 2
+look for door then play the map | 2
+search for emails then lower the file | 2
+open the garage and also scan the photo | 2
+turn off lights then also lower the timer | 2
+download the coffee then also download the flight | 2
+set the reminder and specifically lower the door | 2
+upload the alarm and specifically print the tea | 2
+check the weather and specifically play the music | 2
+play the map then also open the hotels | 2
+turn off lights and also search for thermostat | 2
+play the volume and also turn off weather | 2
+open the timer and specifically set the hotels | 2
+check the blinds then also brew some photo | 2
+print the restaurants then search for news | 2
+shuffle the report and specifically upload the alarm | 2
+play the restaurants and also set the document | 2
+play the map then also search for messages | 2
+upload the blinds then open the hotels | 2
+raise the emails and also shuffle the music | 2
+turn off emails and also set the map | 2
+turn off weather then also scan the file | 2
+download the door and also turn off brightness | 2
+lower the lights and also lower the music | 2
+lock the document and also brew some emails | 2
+search for brightness then upload the report | 2
+download the lights and also raise the coffee | 2
+upload the blinds and also lower the file | 2
+set the garage and specifically set the blinds | 2
+play the curtains then also turn on event | 2
+scan the restaurants and turn on hotels | 2
+turn off playlist then also turn off event | 2
+check the lights then also download the garage | 2
+check the alarm then download the volume | 2
+shuffle the hotels then look for report | 2
+raise the blinds and also lock the music | 2
+lower the timer and search for document | 2
+set the brightness and specifically open the photo | 2
+turn on event and shuffle the hotels | 2
+brew some volume and specifically set the report | 2
+set the restaurants and also download the brightness | 2
+download the blinds then also lower the restaurants | 2
+shuffle the hotels and also print the lights | 2
+turn off playlist then also raise the volume | 2
+download the map and also clean the weather | 2
+shuffle the map and also open the reminder | 2
+turn on photo then also lower the tea | 2
+upload the alarm then also scan the door | 2
+shuffle the lights and specifically brew some playlist | 2
+raise the flight and specifically clean the thermostat | 2
+lower the tea then look for garage | 2
+set the blinds and look for coffee | 2
+turn off coffee and turn off blinds | 2
+look for report and also brew some file | 2
+play the blinds and also scan the lights | 2
+clean the flight and also set the door | 2
+turn off thermostat then scan the hotels | 2
+look for door and specifically play the hotels | 2
+open the document then also play the playlist | 2
+search for event and also play the brightness | 2
+upload the door and also lower the coffee | 2
+turn off coffee and specifically turn on flight | 2
+scan the flight then also play the tea | 2
+shuffle the lights and also turn off photo | 2
+open the playlist and turn off timer | 2
+look for flight and also play the curtains | 2
+shuffle the messages and set the playlist | 2
+shuffle the reminder then search for curtains | 2
+clean the lights and also look for thermostat | 2
+shuffle the photo then also clean the document | 2
+download the report then print the hotels | 2
+download the volume and also search for timer | 2
+turn off garage then raise the news | 2
+lower the weather then raise the coffee | 2
+download the file and also turn on coffee | 2
+open the messages and open the report | 2
+brew some volume then also clean the music | 2
+check the photo and specifically set the volume | 2
+scan the event then also search for music | 2
+shuffle the coffee then download the weather | 2
+print the event and specifically set the reminder | 2
+brew some photo and specifically raise the weather | 2
+lower the garage then shuffle the report | 2
+set the map and also raise the lights | 2
+open the alarm and check the hotels | 2
+scan the volume then turn off flight | 2
+clean the tea then lower the curtains | 2
+play the flight and also look for volume | 2
+turn off photo and also turn on reminder | 2
+raise the reminder then turn on file | 2
+turn off hotels and also look for timer | 2
+play the alarm then check the hotels | 2
+shuffle the photo then also open the report | 2
+lock the reminder and also look for garage | 2
+scan the weather then also raise the coffee | 2
+lower the curtains and specifically turn on file | 2
+look for blinds and also turn on document | 2
+scan the file then turn off messages | 2
+upload the messages and specifically brew some brightness | 2
+upload the blinds and also clean the garage | 2
+scan the weather and also lock the map | 2
+turn on hotels and also open the event | 2
+upload the volume and specifically open the map | 2
+print the playlist then also download the flight | 2
+check the volume and download the map | 2
+turn off reminder and brew some flight | 2
+lock the report and specifically lower the thermostat | 2
+lock the alarm and also set the coffee | 2
+turn off weather then also download the garage | 2
+brew some restaurants and also brew some photo | 2
+check the event and brew some curtains | 2
+set the document and specifically turn on messages | 2
+brew some volume then print the photo | 2
+print the event and also scan the map | 2
+lower the brightness and check the photo | 2
+turn off file then check the volume | 2
+download the map and look for emails | 2
+shuffle the playlist and brew some brightness | 2
+shuffle the thermostat then upload the photo | 2
+upload the messages and also raise the map | 2
+set the tea and print the garage | 2
+clean the lights then turn off thermostat | 2
+lock the map and turn on document | 2
+upload the curtains and scan the messages | 2
+upload the weather then also download the brightness | 2
+set the restaurants then upload the timer | 2
+lower the tea and scan the curtains | 2
+set the volume and also clean the file | 2
+scan the door then also lower the alarm | 2
+print the lights then lower the photo | 2
+brew some file and specifically look for map | 2
+shuffle the photo and also upload the reminder | 2
+play the event and specifically shuffle the brightness | 2
+turn on news and play the alarm | 2
+play the playlist and brew some thermostat | 2
+download the report and search for map | 2
+raise the document and specifically brew some file | 2
+turn off restaurants and also clean the thermostat | 2
+clean the report and also open the map | 2
+brew some door and also look for blinds | 2
+set the alarm and specifically play the event | 2
+raise the music then open the door | 2
+print the blinds then play the flight | 2
+brew some file and also set the alarm | 2
+shuffle the news then also look for map | 2
+print the music and specifically shuffle the alarm | 2
+set the blinds and shuffle the weather | 2
+turn on music then raise the photo | 2
+shuffle the document then also play the messages | 2
+shuffle the messages and shuffle the flight | 2
+upload the news and also set the photo | 2
+check the file and also scan the alarm | 2
+turn off timer and specifically scan the hotels | 2
+search for messages and set the hotels | 2
+turn on restaurants and also lower the alarm | 2
+clean the flight and also clean the weather | 2
+check the reminder then also raise the restaurants | 2
+open the thermostat then check the news | 2
+clean the weather and specifically raise the emails | 2
+brew some coffee then brew some messages | 2
+download the garage then scan the map | 2
+check the curtains then turn off volume | 2
+lower the emails and lock the curtains | 2
+turn on reminder and also turn on emails | 2
+set the emails and also turn off playlist | 2
+print the emails and also brew some file | 2
+download the weather and also lock the tea | 2
+scan the music and specifically set the map | 2
+check the weather and also download the map | 2
+look for curtains then also turn off alarm | 2
+lock the map and also lock the brightness | 2
+download the volume then also download the door | 2
+turn on coffee and also look for photo | 2
+upload the file and also brew some tea | 2
+scan the emails then open the coffee | 2
+scan the music and scan the news | 2
+look for event then lower the news | 2
+play the thermostat and specifically clean the alarm | 2
+lower the door and specifically search for hotels | 2
+set the event then play the lights | 2
+scan the event and specifically set the document | 2
+lock the volume and search for reminder | 2
+print the alarm then also raise the event | 2
+open the timer and also scan the reminder | 2
+set the volume then also brew some coffee | 2
+search for report and specifically upload the alarm | 2
+shuffle the weather then turn off thermostat | 2
+upload the music and specifically set the photo | 2
+play the blinds and specifically set the volume | 2
+search for timer then also shuffle the playlist | 2
+download the file and lower the hotels | 2
+check the reminder then also play the map | 2
+turn off thermostat then also print the emails | 2
+check the reminder then also turn off garage | 2
+look for weather and also open the news | 2
+shuffle the report and specifically raise the curtains | 2
+search for photo then also scan the flight | 2
+check the blinds and also clean the tea | 2
+brew some report then also lock the playlist | 2
+open the event and also scan the blinds | 2
+raise the event and also upload the coffee | 2
+play the door then also print the thermostat | 2
+lock the file and also upload the weather | 2
+scan the hotels and upload the document | 2
+look for news then brew some flight | 2
+scan the event and lower the map | 2
+look for garage and also play the brightness | 2
+search for document then lower the report | 2
+search for coffee then also check the brightness | 2
+turn on file and also scan the document | 2
+raise the restaurants then turn on event | 2
+check the messages then open the lights | 2
+look for blinds and also open the thermostat | 2
+upload the photo then also lock the reminder | 2
+turn on tea then raise the garage | 2
+raise the tea then also scan the blinds | 2
+search for report and upload the reminder | 2
+set the blinds and also check the event | 2
+check the emails and specifically turn on restaurants | 2
+turn off messages and download the coffee | 2
+raise the document then lower the coffee | 2
+look for garage then also open the alarm | 2
+turn off timer and also look for document | 2
+lower the garage and also brew some blinds | 2
+play the emails and specifically print the messages | 2
+scan the coffee then also download the weather | 2
+shuffle the file and specifically upload the photo | 2
+lower the messages and also raise the tea | 2
+turn off blinds then clean the timer | 2
+open the door and also turn off playlist | 2
+download the coffee then search for playlist | 2
+lock the blinds and clean the coffee | 2
+lower the restaurants then lower the timer | 2
+scan the tea and also upload the photo | 2
+raise the alarm then set the lights | 2
+turn off lights then also brew some flight | 2
+print the volume then look for flight | 2
+raise the map and turn on report | 2
+look for garage and map | -1
+play the file and brightness | -1
+play the reminder and document | -1
+set the playlist and door | -1
+play the playlist and brightness | -1
+turn off playlist and event | -1
+lock the report and photo | -1
+brew some music and garage | -1
+set the alarm and weather | -1
+scan the map and coffee | -1
+brew some door and timer | -1
+scan the document and playlist | -1
+lower the garage and reminder | -1
+search for music and news | -1
+search for file and curtains | -1
+open the report and blinds | -1
+print the event and thermostat | -1
+lock the thermostat and lights | -1
+check the curtains and hotels | -1
+check the alarm and lights | -1
+set the garage and document | -1
+print the volume and lights | -1
+upload the hotels and blinds | -1
+lock the restaurants and blinds | -1
+look for playlist and lights | -1
+check the document and music | -1
+check the emails and photo | -1
+turn on brightness and file | -1
+download the restaurants and map | -1
+check the garage and news | -1
+scan the news and reminder | -1
+open the report and flight | -1
+check the weather and music | -1
+upload the curtains and weather | -1
+upload the tea and playlist | -1
+search for news and emails | -1
+check the photo and file | -1
+turn on photo and report | -1
+clean the photo and music | -1
+play the messages and music | -1
+download the hotels and timer | -1
+look for emails and map | -1
+lower the tea and brightness | -1
+turn off report and brightness | -1
+check the door and garage | -1
+brew some door and weather | -1
+search for weather and messages | -1
+look for document and reminder | -1
+turn on reminder and timer | -1
+search for report and coffee | -1
+lock the music and timer | -1
+print the photo and hotels | -1
+play the event and timer | -1
+upload the document and reminder | -1
+raise the lights and tea | -1
+play the messages and event | -1
+upload the music and emails | -1
+shuffle the timer and hotels | -1
+print the flight and file | -1
+play the blinds and news | -1
+look for coffee and alarm | -1
+shuffle the emails and playlist | -1
+turn on thermostat and news | -1
+download the file and tea | -1
+set the music and document | -1
+download the lights and weather | -1
+print the reminder and timer | -1
+look for file and tea | -1
+lock the tea and emails | -1
+brew some alarm and timer | -1
+turn on brightness and report | -1
+lower the lights and coffee | -1
+set the emails and volume | -1
+look for flight and messages | -1
+play the music and brightness | -1
+upload the map and door | -1
+download the timer and flight | -1
+scan the playlist and coffee | -1
+look for lights and emails | -1
+brew some playlist and door | -1
+search for document and messages | -1
+download the tea and lights | -1
+download the news and weather | -1
+lower the report and lights | -1
+brew some volume and event | -1
+download the tea and map | -1
+look for playlist and restaurants | -1
+look for curtains and report | -1
+search for flight and photo | -1
+scan the messages and music | -1
+upload the door and weather | -1
+turn on map and volume | -1
+shuffle the file and garage | -1
+turn on lights and emails | -1
+brew some hotels and music | -1
+set the report and coffee | -1
+open the curtains and volume | -1
+turn off tea and coffee | -1
+search for thermostat and volume | -1
+turn on photo and messages | -1
